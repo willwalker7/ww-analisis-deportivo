@@ -66,14 +66,14 @@
       "logo": "https://crests.football-data.org/90.png"
     },
     "points": 27,
-    "played": 13,
+    "played": 14,
     "win": 8,
     "draw": 3,
-    "lose": 2,
+    "lose": 3,
     "goals_for": 21,
-    "goals_against": 16,
-    "goal_diff": 5,
-    "form": "D,W,W,D,L"
+    "goals_against": 17,
+    "goal_diff": 4,
+    "form": "L,D,W,W,D"
   },
   {
     "rank": 5,
@@ -116,6 +116,25 @@
   {
     "rank": 7,
     "team": {
+      "id": 77,
+      "name": "Athletic",
+      "full_name": "Athletic Club",
+      "tla": "ATH",
+      "logo": "https://crests.football-data.org/77.png"
+    },
+    "points": 19,
+    "played": 13,
+    "win": 5,
+    "draw": 4,
+    "lose": 4,
+    "goals_for": 19,
+    "goals_against": 15,
+    "goal_diff": 4,
+    "form": "W,L,D,W,W"
+  },
+  {
+    "rank": 8,
+    "team": {
       "id": 559,
       "name": "Sevilla FC",
       "full_name": "Sevilla FC",
@@ -131,25 +150,6 @@
     "goals_against": 20,
     "goal_diff": -2,
     "form": "D,D,L,W,L"
-  },
-  {
-    "rank": 8,
-    "team": {
-      "id": 77,
-      "name": "Athletic",
-      "full_name": "Athletic Club",
-      "tla": "ATH",
-      "logo": "https://crests.football-data.org/77.png"
-    },
-    "points": 16,
-    "played": 12,
-    "win": 4,
-    "draw": 4,
-    "lose": 4,
-    "goals_for": 15,
-    "goals_against": 12,
-    "goal_diff": 3,
-    "form": "L,D,W,W,L"
   },
   {
     "rank": 9,
@@ -230,6 +230,25 @@
   {
     "rank": 13,
     "team": {
+      "id": 87,
+      "name": "Rayo Vallecano",
+      "full_name": "Rayo Vallecano de Madrid",
+      "tla": "RAY",
+      "logo": "https://crests.football-data.org/87.png"
+    },
+    "points": 15,
+    "played": 13,
+    "win": 4,
+    "draw": 3,
+    "lose": 6,
+    "goals_for": 16,
+    "goals_against": 22,
+    "goal_diff": -6,
+    "form": "W,L,L,W,L"
+  },
+  {
+    "rank": 14,
+    "team": {
       "id": 79,
       "name": "Osasuna",
       "full_name": "CA Osasuna",
@@ -247,7 +266,7 @@
     "form": "W,D,L,L,W"
   },
   {
-    "rank": 14,
+    "rank": 15,
     "team": {
       "id": 558,
       "name": "Celta",
@@ -266,7 +285,7 @@
     "form": "L,D,L,D,W"
   },
   {
-    "rank": 15,
+    "rank": 16,
     "team": {
       "id": 88,
       "name": "Levante",
@@ -283,25 +302,6 @@
     "goals_against": 25,
     "goal_diff": -7,
     "form": "L,D,D,L,L"
-  },
-  {
-    "rank": 16,
-    "team": {
-      "id": 87,
-      "name": "Rayo Vallecano",
-      "full_name": "Rayo Vallecano de Madrid",
-      "tla": "RAY",
-      "logo": "https://crests.football-data.org/87.png"
-    },
-    "points": 12,
-    "played": 12,
-    "win": 3,
-    "draw": 3,
-    "lose": 6,
-    "goals_for": 15,
-    "goals_against": 22,
-    "goal_diff": -7,
-    "form": "L,L,W,L,D"
   },
   {
     "rank": 17,
@@ -370,13 +370,13 @@
       "logo": "https://crests.football-data.org/84.png"
     },
     "points": 5,
-    "played": 13,
+    "played": 14,
     "win": 0,
     "draw": 5,
-    "lose": 8,
-    "goals_for": 9,
-    "goals_against": 24,
-    "goal_diff": -15,
-    "form": "L,L,L,D,L"
+    "lose": 9,
+    "goals_for": 12,
+    "goals_against": 28,
+    "goal_diff": -16,
+    "form": "L,L,L,L,D"
   }
 ]

@@ -3253,7 +3253,7 @@
     "id": 564760,
     "date": "2026-11-28T13:00:00Z",
     "round": "Jornada 14",
-    "status": "LIVE",
+    "status": "FT",
     "elapsed": null,
     "home": {
       "id": 90,
@@ -3271,14 +3271,14 @@
     },
     "goals": {
       "home": 0,
-      "away": 0
+      "away": 1
     }
   },
   {
     "id": 564767,
     "date": "2026-11-28T15:15:00Z",
     "round": "Jornada 14",
-    "status": "NS",
+    "status": "FT",
     "elapsed": null,
     "home": {
       "id": 84,
@@ -3295,15 +3295,15 @@
       "logo": "https://crests.football-data.org/77.png"
     },
     "goals": {
-      "home": null,
-      "away": null
+      "home": 3,
+      "away": 4
     }
   },
   {
     "id": 564759,
     "date": "2026-11-28T17:30:00Z",
     "round": "Jornada 14",
-    "status": "NS",
+    "status": "LIVE",
     "elapsed": null,
     "home": {
       "id": 285,
@@ -3320,8 +3320,8 @@
       "logo": "https://crests.football-data.org/78.png"
     },
     "goals": {
-      "home": null,
-      "away": null
+      "home": 0,
+      "away": 2
     }
   },
   {
