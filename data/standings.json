@@ -21,6 +21,25 @@
   {
     "rank": 2,
     "team": {
+      "id": 78,
+      "name": "Atleti",
+      "full_name": "Club Atlético de Madrid",
+      "tla": "ATL",
+      "logo": "https://crests.football-data.org/78.png"
+    },
+    "points": 34,
+    "played": 14,
+    "win": 11,
+    "draw": 1,
+    "lose": 2,
+    "goals_for": 29,
+    "goals_against": 12,
+    "goal_diff": 17,
+    "form": "W,W,L,W,W"
+  },
+  {
+    "rank": 3,
+    "team": {
       "id": 86,
       "name": "Real Madrid",
       "full_name": "Real Madrid CF",
@@ -28,33 +47,14 @@
       "logo": "https://crests.football-data.org/86.png"
     },
     "points": 33,
-    "played": 13,
+    "played": 14,
     "win": 11,
     "draw": 0,
-    "lose": 2,
-    "goals_for": 33,
-    "goals_against": 11,
-    "goal_diff": 22,
-    "form": "W,W,W,W,W"
-  },
-  {
-    "rank": 3,
-    "team": {
-      "id": 78,
-      "name": "Atleti",
-      "full_name": "Club Atlético de Madrid",
-      "tla": "ATL",
-      "logo": "https://crests.football-data.org/78.png"
-    },
-    "points": 31,
-    "played": 13,
-    "win": 10,
-    "draw": 1,
-    "lose": 2,
-    "goals_for": 26,
-    "goals_against": 10,
-    "goal_diff": 16,
-    "form": "W,L,W,W,W"
+    "lose": 3,
+    "goals_for": 34,
+    "goals_against": 13,
+    "goal_diff": 21,
+    "form": "L,W,W,W,W"
   },
   {
     "rank": 4,
@@ -135,6 +135,25 @@
   {
     "rank": 8,
     "team": {
+      "id": 263,
+      "name": "Alavés",
+      "full_name": "Deportivo Alavés",
+      "tla": "ALA",
+      "logo": "https://crests.football-data.org/263.png"
+    },
+    "points": 19,
+    "played": 14,
+    "win": 5,
+    "draw": 4,
+    "lose": 5,
+    "goals_for": 20,
+    "goals_against": 19,
+    "goal_diff": 1,
+    "form": "W,W,D,L,D"
+  },
+  {
+    "rank": 9,
+    "team": {
       "id": 559,
       "name": "Sevilla FC",
       "full_name": "Sevilla FC",
@@ -150,25 +169,6 @@
     "goals_against": 20,
     "goal_diff": -2,
     "form": "D,D,L,W,L"
-  },
-  {
-    "rank": 9,
-    "team": {
-      "id": 263,
-      "name": "Alavés",
-      "full_name": "Deportivo Alavés",
-      "tla": "ALA",
-      "logo": "https://crests.football-data.org/263.png"
-    },
-    "points": 16,
-    "played": 13,
-    "win": 4,
-    "draw": 4,
-    "lose": 5,
-    "goals_for": 18,
-    "goals_against": 18,
-    "goal_diff": 0,
-    "form": "W,D,L,D,L"
   },
   {
     "rank": 10,
@@ -351,14 +351,14 @@
       "logo": "https://crests.football-data.org/285.png"
     },
     "points": 11,
-    "played": 13,
+    "played": 14,
     "win": 2,
     "draw": 5,
-    "lose": 6,
-    "goals_for": 15,
-    "goals_against": 21,
-    "goal_diff": -6,
-    "form": "D,L,L,W,D"
+    "lose": 7,
+    "goals_for": 17,
+    "goals_against": 24,
+    "goal_diff": -7,
+    "form": "L,D,L,L,W"
   },
   {
     "rank": 20,
