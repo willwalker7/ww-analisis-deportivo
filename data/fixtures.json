@@ -3353,7 +3353,7 @@
     "id": 564761,
     "date": "2026-11-29T13:00:00Z",
     "round": "Jornada 14",
-    "status": "NS",
+    "status": "LIVE",
     "elapsed": null,
     "home": {
       "id": 95,
@@ -3370,8 +3370,8 @@
       "logo": "https://crests.football-data.org/79.png"
     },
     "goals": {
-      "home": null,
-      "away": null
+      "home": 0,
+      "away": 0
     }
   },
   {
