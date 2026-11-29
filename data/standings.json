@@ -8,15 +8,15 @@
       "tla": "FCB",
       "logo": "https://crests.football-data.org/81.png"
     },
-    "points": 36,
-    "played": 13,
-    "win": 12,
+    "points": 39,
+    "played": 14,
+    "win": 13,
     "draw": 0,
     "lose": 1,
-    "goals_for": 51,
-    "goals_against": 15,
-    "goal_diff": 36,
-    "form": "W,W,W,L,W"
+    "goals_for": 56,
+    "goals_against": 16,
+    "goal_diff": 40,
+    "form": "W,W,W,W,L"
   },
   {
     "rank": 2,
@@ -173,6 +173,25 @@
   {
     "rank": 10,
     "team": {
+      "id": 79,
+      "name": "Osasuna",
+      "full_name": "CA Osasuna",
+      "tla": "OSA",
+      "logo": "https://crests.football-data.org/79.png"
+    },
+    "points": 16,
+    "played": 14,
+    "win": 4,
+    "draw": 4,
+    "lose": 6,
+    "goals_for": 14,
+    "goals_against": 24,
+    "goal_diff": -10,
+    "form": "D,W,D,L,L"
+  },
+  {
+    "rank": 11,
+    "team": {
       "id": 94,
       "name": "Villarreal",
       "full_name": "Villarreal CF",
@@ -190,7 +209,7 @@
     "form": "L,W,L,W,D"
   },
   {
-    "rank": 11,
+    "rank": 12,
     "team": {
       "id": 80,
       "name": "Espanyol",
@@ -209,7 +228,7 @@
     "form": "W,D,W,L,L"
   },
   {
-    "rank": 12,
+    "rank": 13,
     "team": {
       "id": 560,
       "name": "Deportivo",
@@ -218,17 +237,17 @@
       "logo": "https://crests.football-data.org/560.png"
     },
     "points": 15,
-    "played": 13,
+    "played": 14,
     "win": 3,
     "draw": 6,
-    "lose": 4,
-    "goals_for": 16,
-    "goals_against": 17,
-    "goal_diff": -1,
-    "form": "L,D,W,L,D"
+    "lose": 5,
+    "goals_for": 17,
+    "goals_against": 22,
+    "goal_diff": -5,
+    "form": "L,L,D,W,L"
   },
   {
-    "rank": 13,
+    "rank": 14,
     "team": {
       "id": 87,
       "name": "Rayo Vallecano",
@@ -245,25 +264,6 @@
     "goals_against": 22,
     "goal_diff": -6,
     "form": "W,L,L,W,L"
-  },
-  {
-    "rank": 14,
-    "team": {
-      "id": 79,
-      "name": "Osasuna",
-      "full_name": "CA Osasuna",
-      "tla": "OSA",
-      "logo": "https://crests.football-data.org/79.png"
-    },
-    "points": 15,
-    "played": 13,
-    "win": 4,
-    "draw": 3,
-    "lose": 6,
-    "goals_for": 13,
-    "goals_against": 23,
-    "goal_diff": -10,
-    "form": "W,D,L,L,W"
   },
   {
     "rank": 15,
@@ -287,6 +287,25 @@
   {
     "rank": 16,
     "team": {
+      "id": 95,
+      "name": "Valencia",
+      "full_name": "Valencia CF",
+      "tla": "VAL",
+      "logo": "https://crests.football-data.org/95.png"
+    },
+    "points": 13,
+    "played": 14,
+    "win": 3,
+    "draw": 4,
+    "lose": 7,
+    "goals_for": 10,
+    "goals_against": 21,
+    "goal_diff": -11,
+    "form": "D,W,L,W,L"
+  },
+  {
+    "rank": 17,
+    "team": {
       "id": 88,
       "name": "Levante",
       "full_name": "Levante UD",
@@ -302,25 +321,6 @@
     "goals_against": 25,
     "goal_diff": -7,
     "form": "L,D,D,L,L"
-  },
-  {
-    "rank": 17,
-    "team": {
-      "id": 95,
-      "name": "Valencia",
-      "full_name": "Valencia CF",
-      "tla": "VAL",
-      "logo": "https://crests.football-data.org/95.png"
-    },
-    "points": 12,
-    "played": 13,
-    "win": 3,
-    "draw": 3,
-    "lose": 7,
-    "goals_for": 9,
-    "goals_against": 20,
-    "goal_diff": -11,
-    "form": "W,L,W,L,D"
   },
   {
     "rank": 18,
