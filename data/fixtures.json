@@ -4050,24 +4050,99 @@
     }
   },
   {
-    "id": 564788,
-    "date": "2026-12-20T00:00:00Z",
+    "id": 564797,
+    "date": "2026-12-19T13:00:00Z",
     "round": "Jornada 17",
     "status": "NS",
     "elapsed": null,
     "home": {
-      "id": 77,
-      "name": "Athletic",
-      "full_name": "Athletic Club",
-      "tla": "ATH",
-      "logo": "https://crests.football-data.org/77.png"
+      "id": 559,
+      "name": "Sevilla FC",
+      "full_name": "Sevilla FC",
+      "tla": "SEV",
+      "logo": "https://crests.football-data.org/559.png"
     },
     "away": {
-      "id": 90,
-      "name": "Real Betis",
-      "full_name": "Real Betis Balompié",
-      "tla": "BET",
-      "logo": "https://crests.football-data.org/90.png"
+      "id": 5335,
+      "name": "Santander",
+      "full_name": "Real Racing Club de Santander",
+      "tla": "SAN",
+      "logo": "https://crests.football-data.org/5335.png"
+    },
+    "goals": {
+      "home": null,
+      "away": null
+    }
+  },
+  {
+    "id": 564791,
+    "date": "2026-12-19T15:15:00Z",
+    "round": "Jornada 17",
+    "status": "NS",
+    "elapsed": null,
+    "home": {
+      "id": 95,
+      "name": "Valencia",
+      "full_name": "Valencia CF",
+      "tla": "VAL",
+      "logo": "https://crests.football-data.org/95.png"
+    },
+    "away": {
+      "id": 80,
+      "name": "Espanyol",
+      "full_name": "RCD Espanyol de Barcelona",
+      "tla": "ESP",
+      "logo": "https://crests.football-data.org/80.png"
+    },
+    "goals": {
+      "home": null,
+      "away": null
+    }
+  },
+  {
+    "id": 564792,
+    "date": "2026-12-19T17:30:00Z",
+    "round": "Jornada 17",
+    "status": "NS",
+    "elapsed": null,
+    "home": {
+      "id": 79,
+      "name": "Osasuna",
+      "full_name": "CA Osasuna",
+      "tla": "OSA",
+      "logo": "https://crests.football-data.org/79.png"
+    },
+    "away": {
+      "id": 94,
+      "name": "Villarreal",
+      "full_name": "Villarreal CF",
+      "tla": "VIL",
+      "logo": "https://crests.football-data.org/94.png"
+    },
+    "goals": {
+      "home": null,
+      "away": null
+    }
+  },
+  {
+    "id": 564793,
+    "date": "2026-12-19T20:00:00Z",
+    "round": "Jornada 17",
+    "status": "NS",
+    "elapsed": null,
+    "home": {
+      "id": 81,
+      "name": "Barça",
+      "full_name": "FC Barcelona",
+      "tla": "FCB",
+      "logo": "https://crests.football-data.org/81.png"
+    },
+    "away": {
+      "id": 92,
+      "name": "Real Sociedad",
+      "full_name": "Real Sociedad de Fútbol",
+      "tla": "RSO",
+      "logo": "https://crests.football-data.org/92.png"
     },
     "goals": {
       "home": null,
@@ -4100,133 +4175,8 @@
     }
   },
   {
-    "id": 564790,
-    "date": "2026-12-20T00:00:00Z",
-    "round": "Jornada 17",
-    "status": "NS",
-    "elapsed": null,
-    "home": {
-      "id": 263,
-      "name": "Alavés",
-      "full_name": "Deportivo Alavés",
-      "tla": "ALA",
-      "logo": "https://crests.football-data.org/263.png"
-    },
-    "away": {
-      "id": 285,
-      "name": "Elche",
-      "full_name": "Elche CF",
-      "tla": "ELC",
-      "logo": "https://crests.football-data.org/285.png"
-    },
-    "goals": {
-      "home": null,
-      "away": null
-    }
-  },
-  {
-    "id": 564791,
-    "date": "2026-12-20T00:00:00Z",
-    "round": "Jornada 17",
-    "status": "NS",
-    "elapsed": null,
-    "home": {
-      "id": 95,
-      "name": "Valencia",
-      "full_name": "Valencia CF",
-      "tla": "VAL",
-      "logo": "https://crests.football-data.org/95.png"
-    },
-    "away": {
-      "id": 80,
-      "name": "Espanyol",
-      "full_name": "RCD Espanyol de Barcelona",
-      "tla": "ESP",
-      "logo": "https://crests.football-data.org/80.png"
-    },
-    "goals": {
-      "home": null,
-      "away": null
-    }
-  },
-  {
-    "id": 564792,
-    "date": "2026-12-20T00:00:00Z",
-    "round": "Jornada 17",
-    "status": "NS",
-    "elapsed": null,
-    "home": {
-      "id": 79,
-      "name": "Osasuna",
-      "full_name": "CA Osasuna",
-      "tla": "OSA",
-      "logo": "https://crests.football-data.org/79.png"
-    },
-    "away": {
-      "id": 94,
-      "name": "Villarreal",
-      "full_name": "Villarreal CF",
-      "tla": "VIL",
-      "logo": "https://crests.football-data.org/94.png"
-    },
-    "goals": {
-      "home": null,
-      "away": null
-    }
-  },
-  {
-    "id": 564793,
-    "date": "2026-12-20T00:00:00Z",
-    "round": "Jornada 17",
-    "status": "NS",
-    "elapsed": null,
-    "home": {
-      "id": 81,
-      "name": "Barça",
-      "full_name": "FC Barcelona",
-      "tla": "FCB",
-      "logo": "https://crests.football-data.org/81.png"
-    },
-    "away": {
-      "id": 92,
-      "name": "Real Sociedad",
-      "full_name": "Real Sociedad de Fútbol",
-      "tla": "RSO",
-      "logo": "https://crests.football-data.org/92.png"
-    },
-    "goals": {
-      "home": null,
-      "away": null
-    }
-  },
-  {
-    "id": 564794,
-    "date": "2026-12-20T00:00:00Z",
-    "round": "Jornada 17",
-    "status": "NS",
-    "elapsed": null,
-    "home": {
-      "id": 558,
-      "name": "Celta",
-      "full_name": "RC Celta de Vigo",
-      "tla": "CEL",
-      "logo": "https://crests.football-data.org/558.png"
-    },
-    "away": {
-      "id": 78,
-      "name": "Atleti",
-      "full_name": "Club Atlético de Madrid",
-      "tla": "ATL",
-      "logo": "https://crests.football-data.org/78.png"
-    },
-    "goals": {
-      "home": null,
-      "away": null
-    }
-  },
-  {
     "id": 564795,
-    "date": "2026-12-20T00:00:00Z",
+    "date": "2026-12-20T13:00:00Z",
     "round": "Jornada 17",
     "status": "NS",
     "elapsed": null,
@@ -4250,8 +4200,58 @@
     }
   },
   {
+    "id": 564794,
+    "date": "2026-12-20T15:15:00Z",
+    "round": "Jornada 17",
+    "status": "NS",
+    "elapsed": null,
+    "home": {
+      "id": 558,
+      "name": "Celta",
+      "full_name": "RC Celta de Vigo",
+      "tla": "CEL",
+      "logo": "https://crests.football-data.org/558.png"
+    },
+    "away": {
+      "id": 78,
+      "name": "Atleti",
+      "full_name": "Club Atlético de Madrid",
+      "tla": "ATL",
+      "logo": "https://crests.football-data.org/78.png"
+    },
+    "goals": {
+      "home": null,
+      "away": null
+    }
+  },
+  {
+    "id": 564790,
+    "date": "2026-12-20T17:30:00Z",
+    "round": "Jornada 17",
+    "status": "NS",
+    "elapsed": null,
+    "home": {
+      "id": 263,
+      "name": "Alavés",
+      "full_name": "Deportivo Alavés",
+      "tla": "ALA",
+      "logo": "https://crests.football-data.org/263.png"
+    },
+    "away": {
+      "id": 285,
+      "name": "Elche",
+      "full_name": "Elche CF",
+      "tla": "ELC",
+      "logo": "https://crests.football-data.org/285.png"
+    },
+    "goals": {
+      "home": null,
+      "away": null
+    }
+  },
+  {
     "id": 564796,
-    "date": "2026-12-20T00:00:00Z",
+    "date": "2026-12-20T20:00:00Z",
     "round": "Jornada 17",
     "status": "NS",
     "elapsed": null,
@@ -4275,24 +4275,24 @@
     }
   },
   {
-    "id": 564797,
-    "date": "2026-12-20T00:00:00Z",
+    "id": 564788,
+    "date": "2026-12-21T20:00:00Z",
     "round": "Jornada 17",
     "status": "NS",
     "elapsed": null,
     "home": {
-      "id": 559,
-      "name": "Sevilla FC",
-      "full_name": "Sevilla FC",
-      "tla": "SEV",
-      "logo": "https://crests.football-data.org/559.png"
+      "id": 77,
+      "name": "Athletic",
+      "full_name": "Athletic Club",
+      "tla": "ATH",
+      "logo": "https://crests.football-data.org/77.png"
     },
     "away": {
-      "id": 5335,
-      "name": "Santander",
-      "full_name": "Real Racing Club de Santander",
-      "tla": "SAN",
-      "logo": "https://crests.football-data.org/5335.png"
+      "id": 90,
+      "name": "Real Betis",
+      "full_name": "Real Betis Balompié",
+      "tla": "BET",
+      "logo": "https://crests.football-data.org/90.png"
     },
     "goals": {
       "home": null,
