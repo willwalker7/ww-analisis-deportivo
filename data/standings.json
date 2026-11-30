@@ -78,6 +78,25 @@
   {
     "rank": 5,
     "team": {
+      "id": 559,
+      "name": "Sevilla FC",
+      "full_name": "Sevilla FC",
+      "tla": "SEV",
+      "logo": "https://crests.football-data.org/559.png"
+    },
+    "points": 22,
+    "played": 14,
+    "win": 6,
+    "draw": 4,
+    "lose": 4,
+    "goals_for": 22,
+    "goals_against": 22,
+    "goal_diff": 0,
+    "form": "W,D,D,L,W"
+  },
+  {
+    "rank": 6,
+    "team": {
       "id": 92,
       "name": "Real Sociedad",
       "full_name": "Real Sociedad de Fútbol",
@@ -85,17 +104,17 @@
       "logo": "https://crests.football-data.org/92.png"
     },
     "points": 22,
-    "played": 13,
+    "played": 14,
     "win": 7,
     "draw": 1,
-    "lose": 5,
-    "goals_for": 23,
-    "goals_against": 23,
-    "goal_diff": 0,
-    "form": "L,W,L,W,W"
+    "lose": 6,
+    "goals_for": 25,
+    "goals_against": 27,
+    "goal_diff": -2,
+    "form": "L,L,W,L,W"
   },
   {
-    "rank": 6,
+    "rank": 7,
     "team": {
       "id": 5335,
       "name": "Santander",
@@ -114,7 +133,7 @@
     "form": "W,W,W,L,W"
   },
   {
-    "rank": 7,
+    "rank": 8,
     "team": {
       "id": 77,
       "name": "Athletic",
@@ -133,7 +152,7 @@
     "form": "W,L,D,W,W"
   },
   {
-    "rank": 8,
+    "rank": 9,
     "team": {
       "id": 263,
       "name": "Alavés",
@@ -152,26 +171,26 @@
     "form": "W,W,D,L,D"
   },
   {
-    "rank": 9,
+    "rank": 10,
     "team": {
-      "id": 559,
-      "name": "Sevilla FC",
-      "full_name": "Sevilla FC",
-      "tla": "SEV",
-      "logo": "https://crests.football-data.org/559.png"
+      "id": 94,
+      "name": "Villarreal",
+      "full_name": "Villarreal CF",
+      "tla": "VIL",
+      "logo": "https://crests.football-data.org/94.png"
     },
-    "points": 19,
-    "played": 13,
+    "points": 18,
+    "played": 14,
     "win": 5,
-    "draw": 4,
-    "lose": 4,
-    "goals_for": 18,
-    "goals_against": 20,
-    "goal_diff": -2,
-    "form": "D,D,L,W,L"
+    "draw": 3,
+    "lose": 6,
+    "goals_for": 21,
+    "goals_against": 19,
+    "goal_diff": 2,
+    "form": "W,L,W,L,W"
   },
   {
-    "rank": 10,
+    "rank": 11,
     "team": {
       "id": 79,
       "name": "Osasuna",
@@ -188,25 +207,6 @@
     "goals_against": 24,
     "goal_diff": -10,
     "form": "D,W,D,L,L"
-  },
-  {
-    "rank": 11,
-    "team": {
-      "id": 94,
-      "name": "Villarreal",
-      "full_name": "Villarreal CF",
-      "tla": "VIL",
-      "logo": "https://crests.football-data.org/94.png"
-    },
-    "points": 15,
-    "played": 13,
-    "win": 4,
-    "draw": 3,
-    "lose": 6,
-    "goals_for": 19,
-    "goals_against": 18,
-    "goal_diff": 1,
-    "form": "L,W,L,W,D"
   },
   {
     "rank": 12,
@@ -275,14 +275,14 @@
       "logo": "https://crests.football-data.org/558.png"
     },
     "points": 13,
-    "played": 13,
+    "played": 14,
     "win": 2,
     "draw": 7,
-    "lose": 4,
-    "goals_for": 11,
-    "goals_against": 12,
-    "goal_diff": -1,
-    "form": "L,D,L,D,W"
+    "lose": 5,
+    "goals_for": 12,
+    "goals_against": 14,
+    "goal_diff": -2,
+    "form": "L,L,D,L,D"
   },
   {
     "rank": 16,
