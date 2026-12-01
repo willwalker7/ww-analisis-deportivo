@@ -192,6 +192,25 @@
   {
     "rank": 11,
     "team": {
+      "id": 80,
+      "name": "Espanyol",
+      "full_name": "RCD Espanyol de Barcelona",
+      "tla": "ESP",
+      "logo": "https://crests.football-data.org/80.png"
+    },
+    "points": 16,
+    "played": 14,
+    "win": 4,
+    "draw": 4,
+    "lose": 6,
+    "goals_for": 14,
+    "goals_against": 14,
+    "goal_diff": 0,
+    "form": "D,W,D,W,L"
+  },
+  {
+    "rank": 12,
+    "team": {
       "id": 79,
       "name": "Osasuna",
       "full_name": "CA Osasuna",
@@ -207,25 +226,6 @@
     "goals_against": 24,
     "goal_diff": -10,
     "form": "D,W,D,L,L"
-  },
-  {
-    "rank": 12,
-    "team": {
-      "id": 80,
-      "name": "Espanyol",
-      "full_name": "RCD Espanyol de Barcelona",
-      "tla": "ESP",
-      "logo": "https://crests.football-data.org/80.png"
-    },
-    "points": 15,
-    "played": 13,
-    "win": 4,
-    "draw": 3,
-    "lose": 6,
-    "goals_for": 14,
-    "goals_against": 14,
-    "goal_diff": 0,
-    "form": "W,D,W,L,L"
   },
   {
     "rank": 13,
@@ -306,6 +306,25 @@
   {
     "rank": 17,
     "team": {
+      "id": 82,
+      "name": "Getafe",
+      "full_name": "Getafe CF",
+      "tla": "GET",
+      "logo": "https://crests.football-data.org/82.png"
+    },
+    "points": 13,
+    "played": 14,
+    "win": 3,
+    "draw": 4,
+    "lose": 7,
+    "goals_for": 8,
+    "goals_against": 21,
+    "goal_diff": -13,
+    "form": "D,L,L,W,L"
+  },
+  {
+    "rank": 18,
+    "team": {
       "id": 88,
       "name": "Levante",
       "full_name": "Levante UD",
@@ -321,25 +340,6 @@
     "goals_against": 25,
     "goal_diff": -7,
     "form": "L,D,D,L,L"
-  },
-  {
-    "rank": 18,
-    "team": {
-      "id": 82,
-      "name": "Getafe",
-      "full_name": "Getafe CF",
-      "tla": "GET",
-      "logo": "https://crests.football-data.org/82.png"
-    },
-    "points": 12,
-    "played": 13,
-    "win": 3,
-    "draw": 3,
-    "lose": 7,
-    "goals_for": 8,
-    "goals_against": 21,
-    "goal_diff": -13,
-    "form": "L,L,W,L,D"
   },
   {
     "rank": 19,
