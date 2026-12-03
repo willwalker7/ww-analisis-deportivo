@@ -3478,7 +3478,7 @@
     "id": 564855,
     "date": "2026-12-02T18:00:00Z",
     "round": "Jornada 23",
-    "status": "NS",
+    "status": "FT",
     "elapsed": null,
     "home": {
       "id": 92,
@@ -3495,15 +3495,15 @@
       "logo": "https://crests.football-data.org/86.png"
     },
     "goals": {
-      "home": null,
-      "away": null
+      "home": 0,
+      "away": 4
     }
   },
   {
     "id": 564857,
     "date": "2026-12-02T20:30:00Z",
     "round": "Jornada 23",
-    "status": "NS",
+    "status": "FT",
     "elapsed": null,
     "home": {
       "id": 81,
@@ -3520,8 +3520,8 @@
       "logo": "https://crests.football-data.org/78.png"
     },
     "goals": {
-      "home": null,
-      "away": null
+      "home": 2,
+      "away": 1
     }
   },
   {

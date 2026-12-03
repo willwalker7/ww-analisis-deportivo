@@ -8,18 +8,37 @@
       "tla": "FCB",
       "logo": "https://crests.football-data.org/81.png"
     },
-    "points": 39,
-    "played": 14,
-    "win": 13,
+    "points": 42,
+    "played": 15,
+    "win": 14,
     "draw": 0,
     "lose": 1,
-    "goals_for": 56,
-    "goals_against": 16,
-    "goal_diff": 40,
-    "form": "W,W,W,W,L"
+    "goals_for": 58,
+    "goals_against": 17,
+    "goal_diff": 41,
+    "form": "W,W,W,W,W"
   },
   {
     "rank": 2,
+    "team": {
+      "id": 86,
+      "name": "Real Madrid",
+      "full_name": "Real Madrid CF",
+      "tla": "RMA",
+      "logo": "https://crests.football-data.org/86.png"
+    },
+    "points": 36,
+    "played": 15,
+    "win": 12,
+    "draw": 0,
+    "lose": 3,
+    "goals_for": 38,
+    "goals_against": 13,
+    "goal_diff": 25,
+    "form": "W,L,W,W,W"
+  },
+  {
+    "rank": 3,
     "team": {
       "id": 78,
       "name": "Atleti",
@@ -28,33 +47,14 @@
       "logo": "https://crests.football-data.org/78.png"
     },
     "points": 34,
-    "played": 14,
+    "played": 15,
     "win": 11,
     "draw": 1,
-    "lose": 2,
-    "goals_for": 29,
-    "goals_against": 12,
-    "goal_diff": 17,
-    "form": "W,W,L,W,W"
-  },
-  {
-    "rank": 3,
-    "team": {
-      "id": 86,
-      "name": "Real Madrid",
-      "full_name": "Real Madrid CF",
-      "tla": "RMA",
-      "logo": "https://crests.football-data.org/86.png"
-    },
-    "points": 33,
-    "played": 14,
-    "win": 11,
-    "draw": 0,
     "lose": 3,
-    "goals_for": 34,
-    "goals_against": 13,
-    "goal_diff": 21,
-    "form": "L,W,W,W,W"
+    "goals_for": 30,
+    "goals_against": 14,
+    "goal_diff": 16,
+    "form": "L,W,W,L,W"
   },
   {
     "rank": 4,
@@ -104,14 +104,14 @@
       "logo": "https://crests.football-data.org/92.png"
     },
     "points": 22,
-    "played": 14,
+    "played": 15,
     "win": 7,
     "draw": 1,
-    "lose": 6,
+    "lose": 7,
     "goals_for": 25,
-    "goals_against": 27,
-    "goal_diff": -2,
-    "form": "L,L,W,L,W"
+    "goals_against": 31,
+    "goal_diff": -6,
+    "form": "L,L,L,W,L"
   },
   {
     "rank": 7,

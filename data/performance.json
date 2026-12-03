@@ -1,17 +1,17 @@
 {
   "live": {
-    "matches": 30,
-    "accuracy_1x2": 0.4,
-    "avg_brier": 0.6385,
-    "avg_log_loss": 1.0607,
-    "accuracy_over_2_5": 0.5333
+    "matches": 32,
+    "accuracy_1x2": 0.4375,
+    "avg_brier": 0.6151,
+    "avg_log_loss": 1.0284,
+    "accuracy_over_2_5": 0.5625
   },
   "backtest": {
-    "matches": 109,
-    "accuracy_1x2": 0.4679,
-    "avg_brier": 0.6097,
-    "avg_log_loss": 1.0195,
-    "accuracy_over_2_5": 0.578,
+    "matches": 111,
+    "accuracy_1x2": 0.4775,
+    "avg_brier": 0.6034,
+    "avg_log_loss": 1.0109,
+    "accuracy_over_2_5": 0.5856,
     "note": "Simulación retrospectiva: cada partido se predice solo con los anteriores."
   }
 }
