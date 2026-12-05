@@ -142,14 +142,14 @@
       "logo": "https://crests.football-data.org/5335.png"
     },
     "points": 20,
-    "played": 14,
+    "played": 15,
     "win": 6,
     "draw": 2,
-    "lose": 6,
-    "goals_for": 23,
-    "goals_against": 33,
-    "goal_diff": -10,
-    "form": "W,W,W,L,W"
+    "lose": 7,
+    "goals_for": 24,
+    "goals_against": 35,
+    "goal_diff": -11,
+    "form": "L,W,W,W,L"
   },
   {
     "rank": 9,
@@ -192,6 +192,44 @@
   {
     "rank": 11,
     "team": {
+      "id": 560,
+      "name": "Deportivo",
+      "full_name": "RC Deportivo La Coruña",
+      "tla": "DEP",
+      "logo": "https://crests.football-data.org/560.png"
+    },
+    "points": 18,
+    "played": 15,
+    "win": 4,
+    "draw": 6,
+    "lose": 5,
+    "goals_for": 19,
+    "goals_against": 23,
+    "goal_diff": -4,
+    "form": "W,L,L,D,W"
+  },
+  {
+    "rank": 12,
+    "team": {
+      "id": 87,
+      "name": "Rayo Vallecano",
+      "full_name": "Rayo Vallecano de Madrid",
+      "tla": "RAY",
+      "logo": "https://crests.football-data.org/87.png"
+    },
+    "points": 18,
+    "played": 14,
+    "win": 5,
+    "draw": 3,
+    "lose": 6,
+    "goals_for": 18,
+    "goals_against": 23,
+    "goal_diff": -5,
+    "form": "W,W,L,L,W"
+  },
+  {
+    "rank": 13,
+    "team": {
       "id": 80,
       "name": "Espanyol",
       "full_name": "RCD Espanyol de Barcelona",
@@ -209,7 +247,7 @@
     "form": "D,D,W,D,W"
   },
   {
-    "rank": 12,
+    "rank": 14,
     "team": {
       "id": 79,
       "name": "Osasuna",
@@ -226,44 +264,6 @@
     "goals_against": 24,
     "goal_diff": -10,
     "form": "D,W,D,L,L"
-  },
-  {
-    "rank": 13,
-    "team": {
-      "id": 560,
-      "name": "Deportivo",
-      "full_name": "RC Deportivo La Coruña",
-      "tla": "DEP",
-      "logo": "https://crests.football-data.org/560.png"
-    },
-    "points": 15,
-    "played": 14,
-    "win": 3,
-    "draw": 6,
-    "lose": 5,
-    "goals_for": 17,
-    "goals_against": 22,
-    "goal_diff": -5,
-    "form": "L,L,D,W,L"
-  },
-  {
-    "rank": 14,
-    "team": {
-      "id": 87,
-      "name": "Rayo Vallecano",
-      "full_name": "Rayo Vallecano de Madrid",
-      "tla": "RAY",
-      "logo": "https://crests.football-data.org/87.png"
-    },
-    "points": 15,
-    "played": 13,
-    "win": 4,
-    "draw": 3,
-    "lose": 6,
-    "goals_for": 16,
-    "goals_against": 22,
-    "goal_diff": -6,
-    "form": "W,L,L,W,L"
   },
   {
     "rank": 15,
@@ -332,14 +332,14 @@
       "logo": "https://crests.football-data.org/88.png"
     },
     "points": 12,
-    "played": 14,
+    "played": 15,
     "win": 2,
     "draw": 6,
-    "lose": 6,
-    "goals_for": 18,
-    "goals_against": 25,
-    "goal_diff": -7,
-    "form": "L,D,D,L,L"
+    "lose": 7,
+    "goals_for": 19,
+    "goals_against": 27,
+    "goal_diff": -8,
+    "form": "L,L,D,D,L"
   },
   {
     "rank": 19,
