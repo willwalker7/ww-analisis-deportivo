@@ -7,67 +7,6 @@
   },
   "matches": [
     {
-      "fixture_id": 564770,
-      "date": "2026-12-04T20:00:00Z",
-      "round": "Jornada 15",
-      "home": {
-        "id": 263,
-        "name": "Alavés",
-        "full_name": "Deportivo Alavés",
-        "tla": "ALA",
-        "logo": "https://crests.football-data.org/263.png"
-      },
-      "away": {
-        "id": 80,
-        "name": "Espanyol",
-        "full_name": "RCD Espanyol de Barcelona",
-        "tla": "ESP",
-        "logo": "https://crests.football-data.org/80.png"
-      },
-      "prediction": {
-        "expected_goals": {
-          "home": 1.11,
-          "away": 1.03
-        },
-        "probabilities": {
-          "home_win": 0.3719,
-          "draw": 0.2958,
-          "away_win": 0.3323
-        },
-        "over_under": {
-          "over_1_5": 0.6307,
-          "over_2_5": 0.3613,
-          "over_3_5": 0.1691
-        },
-        "btts": {
-          "yes": 0.4312,
-          "no": 0.5688
-        },
-        "top_scores": [
-          {
-            "score": "1-1",
-            "probability": 0.1345
-          },
-          {
-            "score": "1-0",
-            "probability": 0.1304
-          },
-          {
-            "score": "0-1",
-            "probability": 0.1213
-          },
-          {
-            "score": "0-0",
-            "probability": 0.1176
-          },
-          {
-            "score": "2-1",
-            "probability": 0.0746
-          }
-        ]
-      }
-    },
-    {
       "fixture_id": 564772,
       "date": "2026-12-05T13:00:00Z",
       "round": "Jornada 15",
