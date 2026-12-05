@@ -3528,7 +3528,7 @@
     "id": 564770,
     "date": "2026-12-04T20:00:00Z",
     "round": "Jornada 15",
-    "status": "NS",
+    "status": "FT",
     "elapsed": null,
     "home": {
       "id": 263,
@@ -3545,15 +3545,15 @@
       "logo": "https://crests.football-data.org/80.png"
     },
     "goals": {
-      "home": null,
-      "away": null
+      "home": 2,
+      "away": 2
     }
   },
   {
     "id": 564772,
     "date": "2026-12-05T13:00:00Z",
     "round": "Jornada 15",
-    "status": "NS",
+    "status": "LIVE",
     "elapsed": null,
     "home": {
       "id": 5335,
@@ -3570,8 +3570,8 @@
       "logo": "https://crests.football-data.org/560.png"
     },
     "goals": {
-      "home": null,
-      "away": null
+      "home": 1,
+      "away": 2
     }
   },
   {
@@ -4150,31 +4150,6 @@
     }
   },
   {
-    "id": 564789,
-    "date": "2026-12-20T00:00:00Z",
-    "round": "Jornada 17",
-    "status": "NS",
-    "elapsed": null,
-    "home": {
-      "id": 82,
-      "name": "Getafe",
-      "full_name": "Getafe CF",
-      "tla": "GET",
-      "logo": "https://crests.football-data.org/82.png"
-    },
-    "away": {
-      "id": 88,
-      "name": "Levante",
-      "full_name": "Levante UD",
-      "tla": "LEV",
-      "logo": "https://crests.football-data.org/88.png"
-    },
-    "goals": {
-      "home": null,
-      "away": null
-    }
-  },
-  {
     "id": 564795,
     "date": "2026-12-20T13:00:00Z",
     "round": "Jornada 17",
@@ -4218,6 +4193,31 @@
       "full_name": "Club Atlético de Madrid",
       "tla": "ATL",
       "logo": "https://crests.football-data.org/78.png"
+    },
+    "goals": {
+      "home": null,
+      "away": null
+    }
+  },
+  {
+    "id": 564789,
+    "date": "2026-12-20T17:30:00Z",
+    "round": "Jornada 17",
+    "status": "NS",
+    "elapsed": null,
+    "home": {
+      "id": 82,
+      "name": "Getafe",
+      "full_name": "Getafe CF",
+      "tla": "GET",
+      "logo": "https://crests.football-data.org/82.png"
+    },
+    "away": {
+      "id": 88,
+      "name": "Levante",
+      "full_name": "Levante UD",
+      "tla": "LEV",
+      "logo": "https://crests.football-data.org/88.png"
     },
     "goals": {
       "home": null,

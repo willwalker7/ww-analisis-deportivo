@@ -116,6 +116,25 @@
   {
     "rank": 7,
     "team": {
+      "id": 263,
+      "name": "Alavés",
+      "full_name": "Deportivo Alavés",
+      "tla": "ALA",
+      "logo": "https://crests.football-data.org/263.png"
+    },
+    "points": 20,
+    "played": 15,
+    "win": 5,
+    "draw": 5,
+    "lose": 5,
+    "goals_for": 22,
+    "goals_against": 21,
+    "goal_diff": 1,
+    "form": "D,W,W,D,L"
+  },
+  {
+    "rank": 8,
+    "team": {
       "id": 5335,
       "name": "Santander",
       "full_name": "Real Racing Club de Santander",
@@ -133,7 +152,7 @@
     "form": "W,W,W,L,W"
   },
   {
-    "rank": 8,
+    "rank": 9,
     "team": {
       "id": 77,
       "name": "Athletic",
@@ -150,25 +169,6 @@
     "goals_against": 15,
     "goal_diff": 4,
     "form": "W,L,D,W,W"
-  },
-  {
-    "rank": 9,
-    "team": {
-      "id": 263,
-      "name": "Alavés",
-      "full_name": "Deportivo Alavés",
-      "tla": "ALA",
-      "logo": "https://crests.football-data.org/263.png"
-    },
-    "points": 19,
-    "played": 14,
-    "win": 5,
-    "draw": 4,
-    "lose": 5,
-    "goals_for": 20,
-    "goals_against": 19,
-    "goal_diff": 1,
-    "form": "W,W,D,L,D"
   },
   {
     "rank": 10,
@@ -198,15 +198,15 @@
       "tla": "ESP",
       "logo": "https://crests.football-data.org/80.png"
     },
-    "points": 16,
-    "played": 14,
+    "points": 17,
+    "played": 15,
     "win": 4,
-    "draw": 4,
+    "draw": 5,
     "lose": 6,
-    "goals_for": 14,
-    "goals_against": 14,
+    "goals_for": 16,
+    "goals_against": 16,
     "goal_diff": 0,
-    "form": "D,W,D,W,L"
+    "form": "D,D,W,D,W"
   },
   {
     "rank": 12,
