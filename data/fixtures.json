@@ -3603,7 +3603,7 @@
     "id": 564776,
     "date": "2026-12-05T17:30:00Z",
     "round": "Jornada 15",
-    "status": "LIVE",
+    "status": "FT",
     "elapsed": null,
     "home": {
       "id": 94,
@@ -3620,15 +3620,15 @@
       "logo": "https://crests.football-data.org/92.png"
     },
     "goals": {
-      "home": 0,
-      "away": 0
+      "home": 3,
+      "away": 1
     }
   },
   {
     "id": 564773,
     "date": "2026-12-05T20:00:00Z",
     "round": "Jornada 15",
-    "status": "NS",
+    "status": "FT",
     "elapsed": null,
     "home": {
       "id": 81,
@@ -3645,8 +3645,8 @@
       "logo": "https://crests.football-data.org/558.png"
     },
     "goals": {
-      "home": null,
-      "away": null
+      "home": 4,
+      "away": 1
     }
   },
   {

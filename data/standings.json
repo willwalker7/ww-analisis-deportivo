@@ -8,14 +8,14 @@
       "tla": "FCB",
       "logo": "https://crests.football-data.org/81.png"
     },
-    "points": 42,
-    "played": 15,
-    "win": 14,
+    "points": 45,
+    "played": 16,
+    "win": 15,
     "draw": 0,
     "lose": 1,
-    "goals_for": 58,
-    "goals_against": 17,
-    "goal_diff": 41,
+    "goals_for": 62,
+    "goals_against": 18,
+    "goal_diff": 44,
     "form": "W,W,W,W,W"
   },
   {
@@ -104,17 +104,36 @@
       "logo": "https://crests.football-data.org/92.png"
     },
     "points": 22,
-    "played": 15,
+    "played": 16,
     "win": 7,
     "draw": 1,
-    "lose": 7,
-    "goals_for": 25,
-    "goals_against": 31,
-    "goal_diff": -6,
-    "form": "L,L,L,W,L"
+    "lose": 8,
+    "goals_for": 26,
+    "goals_against": 34,
+    "goal_diff": -8,
+    "form": "L,L,L,L,W"
   },
   {
     "rank": 7,
+    "team": {
+      "id": 94,
+      "name": "Villarreal",
+      "full_name": "Villarreal CF",
+      "tla": "VIL",
+      "logo": "https://crests.football-data.org/94.png"
+    },
+    "points": 21,
+    "played": 15,
+    "win": 6,
+    "draw": 3,
+    "lose": 6,
+    "goals_for": 24,
+    "goals_against": 20,
+    "goal_diff": 4,
+    "form": "W,W,L,W,L"
+  },
+  {
+    "rank": 8,
     "team": {
       "id": 263,
       "name": "Alavés",
@@ -133,7 +152,7 @@
     "form": "D,W,W,D,L"
   },
   {
-    "rank": 8,
+    "rank": 9,
     "team": {
       "id": 5335,
       "name": "Santander",
@@ -152,7 +171,7 @@
     "form": "L,W,W,W,L"
   },
   {
-    "rank": 9,
+    "rank": 10,
     "team": {
       "id": 77,
       "name": "Athletic",
@@ -169,25 +188,6 @@
     "goals_against": 15,
     "goal_diff": 4,
     "form": "W,L,D,W,W"
-  },
-  {
-    "rank": 10,
-    "team": {
-      "id": 94,
-      "name": "Villarreal",
-      "full_name": "Villarreal CF",
-      "tla": "VIL",
-      "logo": "https://crests.football-data.org/94.png"
-    },
-    "points": 18,
-    "played": 14,
-    "win": 5,
-    "draw": 3,
-    "lose": 6,
-    "goals_for": 21,
-    "goals_against": 19,
-    "goal_diff": 2,
-    "form": "W,L,W,L,W"
   },
   {
     "rank": 11,
@@ -275,14 +275,14 @@
       "logo": "https://crests.football-data.org/558.png"
     },
     "points": 13,
-    "played": 14,
+    "played": 15,
     "win": 2,
     "draw": 7,
-    "lose": 5,
-    "goals_for": 12,
-    "goals_against": 14,
-    "goal_diff": -2,
-    "form": "L,L,D,L,D"
+    "lose": 6,
+    "goals_for": 13,
+    "goals_against": 18,
+    "goal_diff": -5,
+    "form": "L,L,L,D,L"
   },
   {
     "rank": 16,
