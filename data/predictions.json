@@ -1,133 +1,11 @@
 {
   "model": {
     "model": "poisson",
-    "matches_used": 146,
-    "league_home_goals_avg": 1.564,
-    "league_away_goals_avg": 1.412
+    "matches_used": 148,
+    "league_home_goals_avg": 1.563,
+    "league_away_goals_avg": 1.395
   },
   "matches": [
-    {
-      "fixture_id": 564775,
-      "date": "2026-12-06T15:15:00Z",
-      "round": "Jornada 15",
-      "home": {
-        "id": 77,
-        "name": "Athletic",
-        "full_name": "Athletic Club",
-        "tla": "ATH",
-        "logo": "https://crests.football-data.org/77.png"
-      },
-      "away": {
-        "id": 86,
-        "name": "Real Madrid",
-        "full_name": "Real Madrid CF",
-        "tla": "RMA",
-        "logo": "https://crests.football-data.org/86.png"
-      },
-      "prediction": {
-        "expected_goals": {
-          "home": 1.11,
-          "away": 1.82
-        },
-        "probabilities": {
-          "home_win": 0.2309,
-          "draw": 0.2296,
-          "away_win": 0.5395
-        },
-        "over_under": {
-          "over_1_5": 0.7908,
-          "over_2_5": 0.5619,
-          "over_3_5": 0.338
-        },
-        "btts": {
-          "yes": 0.5628,
-          "no": 0.4372
-        },
-        "top_scores": [
-          {
-            "score": "1-1",
-            "probability": 0.1078
-          },
-          {
-            "score": "1-2",
-            "probability": 0.0981
-          },
-          {
-            "score": "0-1",
-            "probability": 0.0968
-          },
-          {
-            "score": "0-2",
-            "probability": 0.0882
-          },
-          {
-            "score": "2-1",
-            "probability": 0.06
-          }
-        ]
-      }
-    },
-    {
-      "fixture_id": 564774,
-      "date": "2026-12-06T17:30:00Z",
-      "round": "Jornada 15",
-      "home": {
-        "id": 82,
-        "name": "Getafe",
-        "full_name": "Getafe CF",
-        "tla": "GET",
-        "logo": "https://crests.football-data.org/82.png"
-      },
-      "away": {
-        "id": 95,
-        "name": "Valencia",
-        "full_name": "Valencia CF",
-        "tla": "VAL",
-        "logo": "https://crests.football-data.org/95.png"
-      },
-      "prediction": {
-        "expected_goals": {
-          "home": 0.9,
-          "away": 0.96
-        },
-        "probabilities": {
-          "home_win": 0.3228,
-          "draw": 0.3221,
-          "away_win": 0.3551
-        },
-        "over_under": {
-          "over_1_5": 0.5549,
-          "over_2_5": 0.2856,
-          "over_3_5": 0.1186
-        },
-        "btts": {
-          "yes": 0.3663,
-          "no": 0.6337
-        },
-        "top_scores": [
-          {
-            "score": "0-0",
-            "probability": 0.1556
-          },
-          {
-            "score": "0-1",
-            "probability": 0.1494
-          },
-          {
-            "score": "1-0",
-            "probability": 0.1401
-          },
-          {
-            "score": "1-1",
-            "probability": 0.1345
-          },
-          {
-            "score": "0-2",
-            "probability": 0.0717
-          }
-        ]
-      }
-    },
     {
       "fixture_id": 564771,
       "date": "2026-12-06T20:00:00Z",
@@ -148,43 +26,43 @@
       },
       "prediction": {
         "expected_goals": {
-          "home": 1.69,
-          "away": 1.05
+          "home": 1.71,
+          "away": 1.04
         },
         "probabilities": {
-          "home_win": 0.5244,
-          "draw": 0.241,
-          "away_win": 0.2345
+          "home_win": 0.5292,
+          "draw": 0.2397,
+          "away_win": 0.2311
         },
         "over_under": {
-          "over_1_5": 0.7585,
-          "over_2_5": 0.5161,
-          "over_3_5": 0.2947
+          "over_1_5": 0.7601,
+          "over_2_5": 0.5183,
+          "over_3_5": 0.2968
         },
         "btts": {
-          "yes": 0.5297,
-          "no": 0.4703
+          "yes": 0.53,
+          "no": 0.47
         },
         "top_scores": [
           {
             "score": "1-1",
-            "probability": 0.1145
+            "probability": 0.1138
           },
           {
             "score": "1-0",
-            "probability": 0.1093
+            "probability": 0.1092
           },
           {
             "score": "2-1",
-            "probability": 0.0969
+            "probability": 0.0971
           },
           {
             "score": "2-0",
-            "probability": 0.0924
+            "probability": 0.0932
           },
           {
             "score": "0-1",
-            "probability": 0.0677
+            "probability": 0.0667
           }
         ]
       }
@@ -209,18 +87,18 @@
       },
       "prediction": {
         "expected_goals": {
-          "home": 2.06,
+          "home": 2.07,
           "away": 1.11
         },
         "probabilities": {
-          "home_win": 0.5907,
-          "draw": 0.2095,
-          "away_win": 0.1998
+          "home_win": 0.5951,
+          "draw": 0.2081,
+          "away_win": 0.1968
         },
         "over_under": {
-          "over_1_5": 0.8248,
-          "over_2_5": 0.6138,
-          "over_3_5": 0.3908
+          "over_1_5": 0.8263,
+          "over_2_5": 0.6161,
+          "over_3_5": 0.3932
         },
         "btts": {
           "yes": 0.5858,
@@ -233,19 +111,19 @@
           },
           {
             "score": "1-1",
-            "probability": 0.0962
+            "probability": 0.0955
           },
           {
             "score": "2-0",
-            "probability": 0.0888
+            "probability": 0.0892
           },
           {
             "score": "1-0",
-            "probability": 0.0864
+            "probability": 0.0861
           },
           {
             "score": "3-1",
-            "probability": 0.0678
+            "probability": 0.0683
           }
         ]
       }
@@ -270,43 +148,43 @@
       },
       "prediction": {
         "expected_goals": {
-          "home": 1.21,
-          "away": 1.44
+          "home": 1.2,
+          "away": 1.4
         },
         "probabilities": {
-          "home_win": 0.3165,
-          "draw": 0.2591,
-          "away_win": 0.4244
+          "home_win": 0.3232,
+          "draw": 0.2624,
+          "away_win": 0.4144
         },
         "over_under": {
-          "over_1_5": 0.7416,
-          "over_2_5": 0.4934,
-          "over_3_5": 0.2743
+          "over_1_5": 0.7326,
+          "over_2_5": 0.4816,
+          "over_3_5": 0.264
         },
         "btts": {
-          "yes": 0.5349,
-          "no": 0.4651
+          "yes": 0.5266,
+          "no": 0.4734
         },
         "top_scores": [
           {
             "score": "1-1",
-            "probability": 0.1232
+            "probability": 0.1248
           },
           {
             "score": "0-1",
-            "probability": 0.102
-          },
-          {
-            "score": "1-2",
-            "probability": 0.0887
+            "probability": 0.1038
           },
           {
             "score": "1-0",
-            "probability": 0.0855
+            "probability": 0.0893
+          },
+          {
+            "score": "1-2",
+            "probability": 0.0872
           },
           {
             "score": "2-1",
-            "probability": 0.0743
+            "probability": 0.075
           }
         ]
       }

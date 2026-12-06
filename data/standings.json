@@ -27,15 +27,15 @@
       "tla": "RMA",
       "logo": "https://crests.football-data.org/86.png"
     },
-    "points": 36,
-    "played": 15,
+    "points": 37,
+    "played": 16,
     "win": 12,
-    "draw": 0,
+    "draw": 1,
     "lose": 3,
-    "goals_for": 38,
-    "goals_against": 13,
+    "goals_for": 39,
+    "goals_against": 14,
     "goal_diff": 25,
-    "form": "W,L,W,W,W"
+    "form": "D,W,L,W,W"
   },
   {
     "rank": 3,
@@ -135,6 +135,25 @@
   {
     "rank": 8,
     "team": {
+      "id": 77,
+      "name": "Athletic",
+      "full_name": "Athletic Club",
+      "tla": "ATH",
+      "logo": "https://crests.football-data.org/77.png"
+    },
+    "points": 20,
+    "played": 14,
+    "win": 5,
+    "draw": 5,
+    "lose": 4,
+    "goals_for": 20,
+    "goals_against": 16,
+    "goal_diff": 4,
+    "form": "D,W,L,D,W"
+  },
+  {
+    "rank": 9,
+    "team": {
       "id": 263,
       "name": "Alavés",
       "full_name": "Deportivo Alavés",
@@ -152,7 +171,7 @@
     "form": "D,W,W,D,L"
   },
   {
-    "rank": 9,
+    "rank": 10,
     "team": {
       "id": 5335,
       "name": "Santander",
@@ -171,26 +190,26 @@
     "form": "L,W,W,W,L"
   },
   {
-    "rank": 10,
+    "rank": 11,
     "team": {
-      "id": 77,
-      "name": "Athletic",
-      "full_name": "Athletic Club",
-      "tla": "ATH",
-      "logo": "https://crests.football-data.org/77.png"
+      "id": 79,
+      "name": "Osasuna",
+      "full_name": "CA Osasuna",
+      "tla": "OSA",
+      "logo": "https://crests.football-data.org/79.png"
     },
     "points": 19,
-    "played": 13,
+    "played": 15,
     "win": 5,
     "draw": 4,
-    "lose": 4,
-    "goals_for": 19,
-    "goals_against": 15,
-    "goal_diff": 4,
-    "form": "W,L,D,W,W"
+    "lose": 6,
+    "goals_for": 16,
+    "goals_against": 24,
+    "goal_diff": -8,
+    "form": "W,D,W,D,L"
   },
   {
-    "rank": 11,
+    "rank": 12,
     "team": {
       "id": 560,
       "name": "Deportivo",
@@ -209,7 +228,7 @@
     "form": "W,L,L,D,W"
   },
   {
-    "rank": 12,
+    "rank": 13,
     "team": {
       "id": 87,
       "name": "Rayo Vallecano",
@@ -228,7 +247,7 @@
     "form": "W,W,L,L,W"
   },
   {
-    "rank": 13,
+    "rank": 14,
     "team": {
       "id": 80,
       "name": "Espanyol",
@@ -245,25 +264,6 @@
     "goals_against": 16,
     "goal_diff": 0,
     "form": "D,D,W,D,W"
-  },
-  {
-    "rank": 14,
-    "team": {
-      "id": 79,
-      "name": "Osasuna",
-      "full_name": "CA Osasuna",
-      "tla": "OSA",
-      "logo": "https://crests.football-data.org/79.png"
-    },
-    "points": 16,
-    "played": 14,
-    "win": 4,
-    "draw": 4,
-    "lose": 6,
-    "goals_for": 14,
-    "goals_against": 24,
-    "goal_diff": -10,
-    "form": "D,W,D,L,L"
   },
   {
     "rank": 15,
@@ -351,14 +351,14 @@
       "logo": "https://crests.football-data.org/285.png"
     },
     "points": 11,
-    "played": 14,
+    "played": 15,
     "win": 2,
     "draw": 5,
-    "lose": 7,
+    "lose": 8,
     "goals_for": 17,
-    "goals_against": 24,
-    "goal_diff": -7,
-    "form": "L,D,L,L,W"
+    "goals_against": 26,
+    "goal_diff": -9,
+    "form": "L,L,D,L,L"
   },
   {
     "rank": 20,
