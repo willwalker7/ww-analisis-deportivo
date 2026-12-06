@@ -3653,7 +3653,7 @@
     "id": 564768,
     "date": "2026-12-06T13:00:00Z",
     "round": "Jornada 15",
-    "status": "NS",
+    "status": "LIVE",
     "elapsed": null,
     "home": {
       "id": 79,
@@ -3670,8 +3670,8 @@
       "logo": "https://crests.football-data.org/285.png"
     },
     "goals": {
-      "home": null,
-      "away": null
+      "home": 2,
+      "away": 0
     }
   },
   {
@@ -4300,49 +4300,24 @@
     }
   },
   {
-    "id": 564798,
-    "date": "2027-01-03T00:00:00Z",
+    "id": 564807,
+    "date": "2027-01-02T13:00:00Z",
     "round": "Jornada 18",
     "status": "NS",
     "elapsed": null,
     "home": {
-      "id": 86,
-      "name": "Real Madrid",
-      "full_name": "Real Madrid CF",
-      "tla": "RMA",
-      "logo": "https://crests.football-data.org/86.png"
+      "id": 87,
+      "name": "Rayo Vallecano",
+      "full_name": "Rayo Vallecano de Madrid",
+      "tla": "RAY",
+      "logo": "https://crests.football-data.org/87.png"
     },
     "away": {
-      "id": 82,
-      "name": "Getafe",
-      "full_name": "Getafe CF",
-      "tla": "GET",
-      "logo": "https://crests.football-data.org/82.png"
-    },
-    "goals": {
-      "home": null,
-      "away": null
-    }
-  },
-  {
-    "id": 564799,
-    "date": "2027-01-03T00:00:00Z",
-    "round": "Jornada 18",
-    "status": "NS",
-    "elapsed": null,
-    "home": {
-      "id": 92,
-      "name": "Real Sociedad",
-      "full_name": "Real Sociedad de Fútbol",
-      "tla": "RSO",
-      "logo": "https://crests.football-data.org/92.png"
-    },
-    "away": {
-      "id": 79,
-      "name": "Osasuna",
-      "full_name": "CA Osasuna",
-      "tla": "OSA",
-      "logo": "https://crests.football-data.org/79.png"
+      "id": 78,
+      "name": "Atleti",
+      "full_name": "Club Atlético de Madrid",
+      "tla": "ATL",
+      "logo": "https://crests.football-data.org/78.png"
     },
     "goals": {
       "home": null,
@@ -4351,7 +4326,7 @@
   },
   {
     "id": 564800,
-    "date": "2027-01-03T00:00:00Z",
+    "date": "2027-01-02T15:15:00Z",
     "round": "Jornada 18",
     "status": "NS",
     "elapsed": null,
@@ -4375,99 +4350,24 @@
     }
   },
   {
-    "id": 564801,
-    "date": "2027-01-03T00:00:00Z",
+    "id": 564799,
+    "date": "2027-01-02T17:30:00Z",
     "round": "Jornada 18",
     "status": "NS",
     "elapsed": null,
     "home": {
-      "id": 5335,
-      "name": "Santander",
-      "full_name": "Real Racing Club de Santander",
-      "tla": "SAN",
-      "logo": "https://crests.football-data.org/5335.png"
+      "id": 92,
+      "name": "Real Sociedad",
+      "full_name": "Real Sociedad de Fútbol",
+      "tla": "RSO",
+      "logo": "https://crests.football-data.org/92.png"
     },
     "away": {
-      "id": 77,
-      "name": "Athletic",
-      "full_name": "Athletic Club",
-      "tla": "ATH",
-      "logo": "https://crests.football-data.org/77.png"
-    },
-    "goals": {
-      "home": null,
-      "away": null
-    }
-  },
-  {
-    "id": 564802,
-    "date": "2027-01-03T00:00:00Z",
-    "round": "Jornada 18",
-    "status": "NS",
-    "elapsed": null,
-    "home": {
-      "id": 84,
-      "name": "Málaga",
-      "full_name": "Málaga CF",
-      "tla": "MAL",
-      "logo": "https://crests.football-data.org/84.png"
-    },
-    "away": {
-      "id": 285,
-      "name": "Elche",
-      "full_name": "Elche CF",
-      "tla": "ELC",
-      "logo": "https://crests.football-data.org/285.png"
-    },
-    "goals": {
-      "home": null,
-      "away": null
-    }
-  },
-  {
-    "id": 564803,
-    "date": "2027-01-03T00:00:00Z",
-    "round": "Jornada 18",
-    "status": "NS",
-    "elapsed": null,
-    "home": {
-      "id": 90,
-      "name": "Real Betis",
-      "full_name": "Real Betis Balompié",
-      "tla": "BET",
-      "logo": "https://crests.football-data.org/90.png"
-    },
-    "away": {
-      "id": 263,
-      "name": "Alavés",
-      "full_name": "Deportivo Alavés",
-      "tla": "ALA",
-      "logo": "https://crests.football-data.org/263.png"
-    },
-    "goals": {
-      "home": null,
-      "away": null
-    }
-  },
-  {
-    "id": 564804,
-    "date": "2027-01-03T00:00:00Z",
-    "round": "Jornada 18",
-    "status": "NS",
-    "elapsed": null,
-    "home": {
-      "id": 558,
-      "name": "Celta",
-      "full_name": "RC Celta de Vigo",
-      "tla": "CEL",
-      "logo": "https://crests.football-data.org/558.png"
-    },
-    "away": {
-      "id": 560,
-      "name": "Deportivo",
-      "full_name": "RC Deportivo La Coruña",
-      "tla": "DEP",
-      "logo": "https://crests.football-data.org/560.png"
+      "id": 79,
+      "name": "Osasuna",
+      "full_name": "CA Osasuna",
+      "tla": "OSA",
+      "logo": "https://crests.football-data.org/79.png"
     },
     "goals": {
       "home": null,
@@ -4476,7 +4376,7 @@
   },
   {
     "id": 564805,
-    "date": "2027-01-03T00:00:00Z",
+    "date": "2027-01-02T20:00:00Z",
     "round": "Jornada 18",
     "status": "NS",
     "elapsed": null,
@@ -4501,7 +4401,7 @@
   },
   {
     "id": 564806,
-    "date": "2027-01-03T00:00:00Z",
+    "date": "2027-01-03T13:00:00Z",
     "round": "Jornada 18",
     "status": "NS",
     "elapsed": null,
@@ -4525,24 +4425,124 @@
     }
   },
   {
-    "id": 564807,
-    "date": "2027-01-03T00:00:00Z",
+    "id": 564798,
+    "date": "2027-01-03T15:15:00Z",
     "round": "Jornada 18",
     "status": "NS",
     "elapsed": null,
     "home": {
-      "id": 87,
-      "name": "Rayo Vallecano",
-      "full_name": "Rayo Vallecano de Madrid",
-      "tla": "RAY",
-      "logo": "https://crests.football-data.org/87.png"
+      "id": 86,
+      "name": "Real Madrid",
+      "full_name": "Real Madrid CF",
+      "tla": "RMA",
+      "logo": "https://crests.football-data.org/86.png"
     },
     "away": {
-      "id": 78,
-      "name": "Atleti",
-      "full_name": "Club Atlético de Madrid",
-      "tla": "ATL",
-      "logo": "https://crests.football-data.org/78.png"
+      "id": 82,
+      "name": "Getafe",
+      "full_name": "Getafe CF",
+      "tla": "GET",
+      "logo": "https://crests.football-data.org/82.png"
+    },
+    "goals": {
+      "home": null,
+      "away": null
+    }
+  },
+  {
+    "id": 564801,
+    "date": "2027-01-03T17:30:00Z",
+    "round": "Jornada 18",
+    "status": "NS",
+    "elapsed": null,
+    "home": {
+      "id": 5335,
+      "name": "Santander",
+      "full_name": "Real Racing Club de Santander",
+      "tla": "SAN",
+      "logo": "https://crests.football-data.org/5335.png"
+    },
+    "away": {
+      "id": 77,
+      "name": "Athletic",
+      "full_name": "Athletic Club",
+      "tla": "ATH",
+      "logo": "https://crests.football-data.org/77.png"
+    },
+    "goals": {
+      "home": null,
+      "away": null
+    }
+  },
+  {
+    "id": 564802,
+    "date": "2027-01-03T17:30:00Z",
+    "round": "Jornada 18",
+    "status": "NS",
+    "elapsed": null,
+    "home": {
+      "id": 84,
+      "name": "Málaga",
+      "full_name": "Málaga CF",
+      "tla": "MAL",
+      "logo": "https://crests.football-data.org/84.png"
+    },
+    "away": {
+      "id": 285,
+      "name": "Elche",
+      "full_name": "Elche CF",
+      "tla": "ELC",
+      "logo": "https://crests.football-data.org/285.png"
+    },
+    "goals": {
+      "home": null,
+      "away": null
+    }
+  },
+  {
+    "id": 564804,
+    "date": "2027-01-03T20:00:00Z",
+    "round": "Jornada 18",
+    "status": "NS",
+    "elapsed": null,
+    "home": {
+      "id": 558,
+      "name": "Celta",
+      "full_name": "RC Celta de Vigo",
+      "tla": "CEL",
+      "logo": "https://crests.football-data.org/558.png"
+    },
+    "away": {
+      "id": 560,
+      "name": "Deportivo",
+      "full_name": "RC Deportivo La Coruña",
+      "tla": "DEP",
+      "logo": "https://crests.football-data.org/560.png"
+    },
+    "goals": {
+      "home": null,
+      "away": null
+    }
+  },
+  {
+    "id": 564803,
+    "date": "2027-01-04T20:00:00Z",
+    "round": "Jornada 18",
+    "status": "NS",
+    "elapsed": null,
+    "home": {
+      "id": 90,
+      "name": "Real Betis",
+      "full_name": "Real Betis Balompié",
+      "tla": "BET",
+      "logo": "https://crests.football-data.org/90.png"
+    },
+    "away": {
+      "id": 263,
+      "name": "Alavés",
+      "full_name": "Deportivo Alavés",
+      "tla": "ALA",
+      "logo": "https://crests.football-data.org/263.png"
     },
     "goals": {
       "home": null,
