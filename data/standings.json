@@ -47,14 +47,14 @@
       "logo": "https://crests.football-data.org/78.png"
     },
     "points": 34,
-    "played": 15,
+    "played": 16,
     "win": 11,
     "draw": 1,
-    "lose": 3,
-    "goals_for": 30,
-    "goals_against": 14,
-    "goal_diff": 16,
-    "form": "L,W,W,L,W"
+    "lose": 4,
+    "goals_for": 35,
+    "goals_against": 20,
+    "goal_diff": 15,
+    "form": "L,L,W,W,L"
   },
   {
     "rank": 4,
@@ -65,15 +65,15 @@
       "tla": "BET",
       "logo": "https://crests.football-data.org/90.png"
     },
-    "points": 27,
-    "played": 14,
-    "win": 8,
+    "points": 30,
+    "played": 15,
+    "win": 9,
     "draw": 3,
     "lose": 3,
-    "goals_for": 21,
-    "goals_against": 17,
-    "goal_diff": 4,
-    "form": "L,D,W,W,D"
+    "goals_for": 27,
+    "goals_against": 22,
+    "goal_diff": 5,
+    "form": "W,L,D,W,W"
   },
   {
     "rank": 5,
@@ -268,6 +268,25 @@
   {
     "rank": 15,
     "team": {
+      "id": 95,
+      "name": "Valencia",
+      "full_name": "Valencia CF",
+      "tla": "VAL",
+      "logo": "https://crests.football-data.org/95.png"
+    },
+    "points": 16,
+    "played": 15,
+    "win": 4,
+    "draw": 4,
+    "lose": 7,
+    "goals_for": 13,
+    "goals_against": 21,
+    "goal_diff": -8,
+    "form": "W,D,W,L,W"
+  },
+  {
+    "rank": 16,
+    "team": {
       "id": 558,
       "name": "Celta",
       "full_name": "RC Celta de Vigo",
@@ -285,25 +304,6 @@
     "form": "L,L,L,D,L"
   },
   {
-    "rank": 16,
-    "team": {
-      "id": 95,
-      "name": "Valencia",
-      "full_name": "Valencia CF",
-      "tla": "VAL",
-      "logo": "https://crests.football-data.org/95.png"
-    },
-    "points": 13,
-    "played": 14,
-    "win": 3,
-    "draw": 4,
-    "lose": 7,
-    "goals_for": 10,
-    "goals_against": 21,
-    "goal_diff": -11,
-    "form": "D,W,L,W,L"
-  },
-  {
     "rank": 17,
     "team": {
       "id": 82,
@@ -313,14 +313,14 @@
       "logo": "https://crests.football-data.org/82.png"
     },
     "points": 13,
-    "played": 14,
+    "played": 15,
     "win": 3,
     "draw": 4,
-    "lose": 7,
+    "lose": 8,
     "goals_for": 8,
-    "goals_against": 21,
-    "goal_diff": -13,
-    "form": "D,L,L,W,L"
+    "goals_against": 24,
+    "goal_diff": -16,
+    "form": "L,D,L,L,W"
   },
   {
     "rank": 18,

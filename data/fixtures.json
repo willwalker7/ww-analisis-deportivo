@@ -3653,7 +3653,7 @@
     "id": 564768,
     "date": "2026-12-06T13:00:00Z",
     "round": "Jornada 15",
-    "status": "NS",
+    "status": "FT",
     "elapsed": null,
     "home": {
       "id": 79,
@@ -3670,15 +3670,15 @@
       "logo": "https://crests.football-data.org/285.png"
     },
     "goals": {
-      "home": null,
-      "away": null
+      "home": 2,
+      "away": 0
     }
   },
   {
     "id": 564775,
     "date": "2026-12-06T15:15:00Z",
     "round": "Jornada 15",
-    "status": "NS",
+    "status": "FT",
     "elapsed": null,
     "home": {
       "id": 77,
@@ -3695,15 +3695,15 @@
       "logo": "https://crests.football-data.org/86.png"
     },
     "goals": {
-      "home": null,
-      "away": null
+      "home": 1,
+      "away": 1
     }
   },
   {
     "id": 564774,
     "date": "2026-12-06T17:30:00Z",
     "round": "Jornada 15",
-    "status": "NS",
+    "status": "FT",
     "elapsed": null,
     "home": {
       "id": 82,
@@ -3720,15 +3720,15 @@
       "logo": "https://crests.football-data.org/95.png"
     },
     "goals": {
-      "home": null,
-      "away": null
+      "home": 0,
+      "away": 3
     }
   },
   {
     "id": 564771,
     "date": "2026-12-06T20:00:00Z",
     "round": "Jornada 15",
-    "status": "NS",
+    "status": "FT",
     "elapsed": null,
     "home": {
       "id": 78,
@@ -3745,8 +3745,8 @@
       "logo": "https://crests.football-data.org/90.png"
     },
     "goals": {
-      "home": null,
-      "away": null
+      "home": 5,
+      "away": 6
     }
   },
   {

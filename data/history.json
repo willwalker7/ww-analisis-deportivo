@@ -2906,8 +2906,18 @@
         }
       ]
     },
-    "result": null,
-    "evaluation": null
+    "result": {
+      "home": 0,
+      "away": 3
+    },
+    "evaluation": {
+      "actual": "away_win",
+      "predicted": "away_win",
+      "hit": true,
+      "brier": 0.6238,
+      "log_loss": 1.0354,
+      "over_2_5_hit": false
+    }
   },
   "564771": {
     "fixture_id": 564771,
@@ -2969,8 +2979,18 @@
         }
       ]
     },
-    "result": null,
-    "evaluation": null
+    "result": {
+      "home": 5,
+      "away": 6
+    },
+    "evaluation": {
+      "actual": "away_win",
+      "predicted": "home_win",
+      "hit": false,
+      "brier": 0.9287,
+      "log_loss": 1.4649,
+      "over_2_5_hit": true
+    }
   },
   "564769": {
     "fixture_id": 564769,
@@ -2992,22 +3012,22 @@
     },
     "prediction": {
       "expected_goals": {
-        "home": 2.06,
-        "away": 1.11
+        "home": 2.02,
+        "away": 1.12
       },
       "probabilities": {
-        "home_win": 0.5907,
-        "draw": 0.2095,
-        "away_win": 0.1998
+        "home_win": 0.5821,
+        "draw": 0.2125,
+        "away_win": 0.2054
       },
       "over_under": {
-        "over_1_5": 0.8248,
-        "over_2_5": 0.6138,
-        "over_3_5": 0.3908
+        "over_1_5": 0.8211,
+        "over_2_5": 0.6079,
+        "over_3_5": 0.3846
       },
       "btts": {
-        "yes": 0.5858,
-        "no": 0.4142
+        "yes": 0.5846,
+        "no": 0.4154
       },
       "top_scores": [
         {
@@ -3016,19 +3036,19 @@
         },
         {
           "score": "1-1",
-          "probability": 0.0962
+          "probability": 0.0978
         },
         {
           "score": "2-0",
-          "probability": 0.0888
+          "probability": 0.0883
         },
         {
           "score": "1-0",
-          "probability": 0.0864
+          "probability": 0.0873
         },
         {
           "score": "3-1",
-          "probability": 0.0678
+          "probability": 0.0667
         }
       ]
     },
@@ -3055,43 +3075,43 @@
     },
     "prediction": {
       "expected_goals": {
-        "home": 1.21,
-        "away": 1.44
+        "home": 1.18,
+        "away": 1.41
       },
       "probabilities": {
-        "home_win": 0.3165,
-        "draw": 0.2591,
-        "away_win": 0.4244
+        "home_win": 0.3146,
+        "draw": 0.2626,
+        "away_win": 0.4228
       },
       "over_under": {
-        "over_1_5": 0.7416,
-        "over_2_5": 0.4934,
-        "over_3_5": 0.2743
+        "over_1_5": 0.73,
+        "over_2_5": 0.4782,
+        "over_3_5": 0.2611
       },
       "btts": {
-        "yes": 0.5349,
-        "no": 0.4651
+        "yes": 0.5229,
+        "no": 0.4771
       },
       "top_scores": [
         {
           "score": "1-1",
-          "probability": 0.1232
+          "probability": 0.1249
         },
         {
           "score": "0-1",
-          "probability": 0.102
-        },
-        {
-          "score": "1-2",
-          "probability": 0.0887
+          "probability": 0.106
         },
         {
           "score": "1-0",
-          "probability": 0.0855
+          "probability": 0.0887
         },
         {
-          "score": "2-1",
-          "probability": 0.0743
+          "score": "1-2",
+          "probability": 0.088
+        },
+        {
+          "score": "0-0",
+          "probability": 0.0753
         }
       ]
     },
