@@ -3118,6 +3118,636 @@
     "result": null,
     "evaluation": null
   },
+  "564783": {
+    "fixture_id": 564783,
+    "date": "2026-12-11T20:00:00Z",
+    "round": "Jornada 16",
+    "home": {
+      "id": 285,
+      "name": "Elche",
+      "full_name": "Elche CF",
+      "tla": "ELC",
+      "logo": "https://crests.football-data.org/285.png"
+    },
+    "away": {
+      "id": 559,
+      "name": "Sevilla FC",
+      "full_name": "Sevilla FC",
+      "tla": "SEV",
+      "logo": "https://crests.football-data.org/559.png"
+    },
+    "prediction": {
+      "expected_goals": {
+        "home": 1.31,
+        "away": 1.6
+      },
+      "probabilities": {
+        "home_win": 0.3137,
+        "draw": 0.2442,
+        "away_win": 0.4421
+      },
+      "over_under": {
+        "over_1_5": 0.7876,
+        "over_2_5": 0.5573,
+        "over_3_5": 0.3335
+      },
+      "btts": {
+        "yes": 0.5835,
+        "no": 0.4165
+      },
+      "top_scores": [
+        {
+          "score": "1-1",
+          "probability": 0.114
+        },
+        {
+          "score": "1-2",
+          "probability": 0.0913
+        },
+        {
+          "score": "0-1",
+          "probability": 0.0869
+        },
+        {
+          "score": "2-1",
+          "probability": 0.0748
+        },
+        {
+          "score": "1-0",
+          "probability": 0.0712
+        }
+      ]
+    },
+    "result": null,
+    "evaluation": null
+  },
+  "564782": {
+    "fixture_id": 564782,
+    "date": "2026-12-12T13:00:00Z",
+    "round": "Jornada 16",
+    "home": {
+      "id": 88,
+      "name": "Levante",
+      "full_name": "Levante UD",
+      "tla": "LEV",
+      "logo": "https://crests.football-data.org/88.png"
+    },
+    "away": {
+      "id": 263,
+      "name": "Alavés",
+      "full_name": "Deportivo Alavés",
+      "tla": "ALA",
+      "logo": "https://crests.football-data.org/263.png"
+    },
+    "prediction": {
+      "expected_goals": {
+        "home": 1.35,
+        "away": 1.59
+      },
+      "probabilities": {
+        "home_win": 0.3253,
+        "draw": 0.2436,
+        "away_win": 0.4311
+      },
+      "over_under": {
+        "over_1_5": 0.7926,
+        "over_2_5": 0.5645,
+        "over_3_5": 0.3406
+      },
+      "btts": {
+        "yes": 0.5907,
+        "no": 0.4093
+      },
+      "top_scores": [
+        {
+          "score": "1-1",
+          "probability": 0.1133
+        },
+        {
+          "score": "1-2",
+          "probability": 0.0902
+        },
+        {
+          "score": "0-1",
+          "probability": 0.0837
+        },
+        {
+          "score": "2-1",
+          "probability": 0.0766
+        },
+        {
+          "score": "1-0",
+          "probability": 0.0711
+        }
+      ]
+    },
+    "result": null,
+    "evaluation": null
+  },
+  "564784": {
+    "fixture_id": 564784,
+    "date": "2026-12-12T15:15:00Z",
+    "round": "Jornada 16",
+    "home": {
+      "id": 94,
+      "name": "Villarreal",
+      "full_name": "Villarreal CF",
+      "tla": "VIL",
+      "logo": "https://crests.football-data.org/94.png"
+    },
+    "away": {
+      "id": 87,
+      "name": "Rayo Vallecano",
+      "full_name": "Rayo Vallecano de Madrid",
+      "tla": "RAY",
+      "logo": "https://crests.football-data.org/87.png"
+    },
+    "prediction": {
+      "expected_goals": {
+        "home": 1.65,
+        "away": 1.14
+      },
+      "probabilities": {
+        "home_win": 0.4923,
+        "draw": 0.2442,
+        "away_win": 0.2635
+      },
+      "over_under": {
+        "over_1_5": 0.7671,
+        "over_2_5": 0.5279,
+        "over_3_5": 0.3056
+      },
+      "btts": {
+        "yes": 0.5494,
+        "no": 0.4506
+      },
+      "top_scores": [
+        {
+          "score": "1-1",
+          "probability": 0.1156
+        },
+        {
+          "score": "1-0",
+          "probability": 0.1014
+        },
+        {
+          "score": "2-1",
+          "probability": 0.0953
+        },
+        {
+          "score": "2-0",
+          "probability": 0.0836
+        },
+        {
+          "score": "0-1",
+          "probability": 0.0701
+        }
+      ]
+    },
+    "result": null,
+    "evaluation": null
+  },
+  "564779": {
+    "fixture_id": 564779,
+    "date": "2026-12-12T17:30:00Z",
+    "round": "Jornada 16",
+    "home": {
+      "id": 84,
+      "name": "Málaga",
+      "full_name": "Málaga CF",
+      "tla": "MAL",
+      "logo": "https://crests.football-data.org/84.png"
+    },
+    "away": {
+      "id": 81,
+      "name": "Barça",
+      "full_name": "FC Barcelona",
+      "tla": "FCB",
+      "logo": "https://crests.football-data.org/81.png"
+    },
+    "prediction": {
+      "expected_goals": {
+        "home": 0.99,
+        "away": 3.67
+      },
+      "probabilities": {
+        "home_win": 0.0582,
+        "draw": 0.0908,
+        "away_win": 0.851
+      },
+      "over_under": {
+        "over_1_5": 0.9465,
+        "over_2_5": 0.8437,
+        "over_3_5": 0.6839
+      },
+      "btts": {
+        "yes": 0.6117,
+        "no": 0.3883
+      },
+      "top_scores": [
+        {
+          "score": "0-3",
+          "probability": 0.0782
+        },
+        {
+          "score": "1-3",
+          "probability": 0.0773
+        },
+        {
+          "score": "0-4",
+          "probability": 0.0718
+        },
+        {
+          "score": "1-4",
+          "probability": 0.071
+        },
+        {
+          "score": "0-2",
+          "probability": 0.0638
+        }
+      ]
+    },
+    "result": null,
+    "evaluation": null
+  },
+  "564785": {
+    "fixture_id": 564785,
+    "date": "2026-12-12T20:00:00Z",
+    "round": "Jornada 16",
+    "home": {
+      "id": 90,
+      "name": "Real Betis",
+      "full_name": "Real Betis Balompié",
+      "tla": "BET",
+      "logo": "https://crests.football-data.org/90.png"
+    },
+    "away": {
+      "id": 5335,
+      "name": "Santander",
+      "full_name": "Real Racing Club de Santander",
+      "tla": "SAN",
+      "logo": "https://crests.football-data.org/5335.png"
+    },
+    "prediction": {
+      "expected_goals": {
+        "home": 2.48,
+        "away": 1.54
+      },
+      "probabilities": {
+        "home_win": 0.5808,
+        "draw": 0.1879,
+        "away_win": 0.2314
+      },
+      "over_under": {
+        "over_1_5": 0.9097,
+        "over_2_5": 0.7644,
+        "over_3_5": 0.5699
+      },
+      "btts": {
+        "yes": 0.7199,
+        "no": 0.2801
+      },
+      "top_scores": [
+        {
+          "score": "2-1",
+          "probability": 0.085
+        },
+        {
+          "score": "3-1",
+          "probability": 0.0702
+        },
+        {
+          "score": "1-1",
+          "probability": 0.0687
+        },
+        {
+          "score": "2-2",
+          "probability": 0.0656
+        },
+        {
+          "score": "2-0",
+          "probability": 0.0551
+        }
+      ]
+    },
+    "result": null,
+    "evaluation": null
+  },
+  "564787": {
+    "fixture_id": 564787,
+    "date": "2026-12-13T13:00:00Z",
+    "round": "Jornada 16",
+    "home": {
+      "id": 78,
+      "name": "Atleti",
+      "full_name": "Club Atlético de Madrid",
+      "tla": "ATL",
+      "logo": "https://crests.football-data.org/78.png"
+    },
+    "away": {
+      "id": 95,
+      "name": "Valencia",
+      "full_name": "Valencia CF",
+      "tla": "VAL",
+      "logo": "https://crests.football-data.org/95.png"
+    },
+    "prediction": {
+      "expected_goals": {
+        "home": 1.92,
+        "away": 1.01
+      },
+      "probabilities": {
+        "home_win": 0.5864,
+        "draw": 0.2196,
+        "away_win": 0.194
+      },
+      "over_under": {
+        "over_1_5": 0.7889,
+        "over_2_5": 0.5591,
+        "over_3_5": 0.3353
+      },
+      "btts": {
+        "yes": 0.5409,
+        "no": 0.4591
+      },
+      "top_scores": [
+        {
+          "score": "1-1",
+          "probability": 0.1037
+        },
+        {
+          "score": "1-0",
+          "probability": 0.1032
+        },
+        {
+          "score": "2-1",
+          "probability": 0.0994
+        },
+        {
+          "score": "2-0",
+          "probability": 0.0988
+        },
+        {
+          "score": "3-1",
+          "probability": 0.0635
+        }
+      ]
+    },
+    "result": null,
+    "evaluation": null
+  },
+  "564781": {
+    "fixture_id": 564781,
+    "date": "2026-12-13T15:15:00Z",
+    "round": "Jornada 16",
+    "home": {
+      "id": 560,
+      "name": "Deportivo",
+      "full_name": "RC Deportivo La Coruña",
+      "tla": "DEP",
+      "logo": "https://crests.football-data.org/560.png"
+    },
+    "away": {
+      "id": 77,
+      "name": "Athletic",
+      "full_name": "Athletic Club",
+      "tla": "ATH",
+      "logo": "https://crests.football-data.org/77.png"
+    },
+    "prediction": {
+      "expected_goals": {
+        "home": 1.18,
+        "away": 1.49
+      },
+      "probabilities": {
+        "home_win": 0.2999,
+        "draw": 0.2564,
+        "away_win": 0.4437
+      },
+      "over_under": {
+        "over_1_5": 0.7452,
+        "over_2_5": 0.4981,
+        "over_3_5": 0.2785
+      },
+      "btts": {
+        "yes": 0.5358,
+        "no": 0.4642
+      },
+      "top_scores": [
+        {
+          "score": "1-1",
+          "probability": 0.1218
+        },
+        {
+          "score": "0-1",
+          "probability": 0.1035
+        },
+        {
+          "score": "1-2",
+          "probability": 0.0907
+        },
+        {
+          "score": "1-0",
+          "probability": 0.0818
+        },
+        {
+          "score": "0-2",
+          "probability": 0.077
+        }
+      ]
+    },
+    "result": null,
+    "evaluation": null
+  },
+  "564786": {
+    "fixture_id": 564786,
+    "date": "2026-12-13T17:30:00Z",
+    "round": "Jornada 16",
+    "home": {
+      "id": 92,
+      "name": "Real Sociedad",
+      "full_name": "Real Sociedad de Fútbol",
+      "tla": "RSO",
+      "logo": "https://crests.football-data.org/92.png"
+    },
+    "away": {
+      "id": 82,
+      "name": "Getafe",
+      "full_name": "Getafe CF",
+      "tla": "GET",
+      "logo": "https://crests.football-data.org/82.png"
+    },
+    "prediction": {
+      "expected_goals": {
+        "home": 1.78,
+        "away": 1.05
+      },
+      "probabilities": {
+        "home_win": 0.5446,
+        "draw": 0.2326,
+        "away_win": 0.2228
+      },
+      "over_under": {
+        "over_1_5": 0.7753,
+        "over_2_5": 0.5396,
+        "over_3_5": 0.3166
+      },
+      "btts": {
+        "yes": 0.5421,
+        "no": 0.4579
+      },
+      "top_scores": [
+        {
+          "score": "1-1",
+          "probability": 0.1101
+        },
+        {
+          "score": "1-0",
+          "probability": 0.1044
+        },
+        {
+          "score": "2-1",
+          "probability": 0.0982
+        },
+        {
+          "score": "2-0",
+          "probability": 0.0931
+        },
+        {
+          "score": "0-1",
+          "probability": 0.0617
+        }
+      ]
+    },
+    "result": null,
+    "evaluation": null
+  },
+  "564780": {
+    "fixture_id": 564780,
+    "date": "2026-12-13T20:00:00Z",
+    "round": "Jornada 16",
+    "home": {
+      "id": 86,
+      "name": "Real Madrid",
+      "full_name": "Real Madrid CF",
+      "tla": "RMA",
+      "logo": "https://crests.football-data.org/86.png"
+    },
+    "away": {
+      "id": 79,
+      "name": "Osasuna",
+      "full_name": "CA Osasuna",
+      "tla": "OSA",
+      "logo": "https://crests.football-data.org/79.png"
+    },
+    "prediction": {
+      "expected_goals": {
+        "home": 2.23,
+        "away": 0.81
+      },
+      "probabilities": {
+        "home_win": 0.6969,
+        "draw": 0.1817,
+        "away_win": 0.1213
+      },
+      "over_under": {
+        "over_1_5": 0.8073,
+        "over_2_5": 0.5865,
+        "over_3_5": 0.3625
+      },
+      "btts": {
+        "yes": 0.4958,
+        "no": 0.5042
+      },
+      "top_scores": [
+        {
+          "score": "2-0",
+          "probability": 0.1189
+        },
+        {
+          "score": "1-0",
+          "probability": 0.1064
+        },
+        {
+          "score": "2-1",
+          "probability": 0.0963
+        },
+        {
+          "score": "3-0",
+          "probability": 0.0885
+        },
+        {
+          "score": "1-1",
+          "probability": 0.0863
+        }
+      ]
+    },
+    "result": null,
+    "evaluation": null
+  },
+  "564778": {
+    "fixture_id": 564778,
+    "date": "2026-12-14T20:00:00Z",
+    "round": "Jornada 16",
+    "home": {
+      "id": 80,
+      "name": "Espanyol",
+      "full_name": "RCD Espanyol de Barcelona",
+      "tla": "ESP",
+      "logo": "https://crests.football-data.org/80.png"
+    },
+    "away": {
+      "id": 558,
+      "name": "Celta",
+      "full_name": "RC Celta de Vigo",
+      "tla": "CEL",
+      "logo": "https://crests.football-data.org/558.png"
+    },
+    "prediction": {
+      "expected_goals": {
+        "home": 1.12,
+        "away": 0.78
+      },
+      "probabilities": {
+        "home_win": 0.4324,
+        "draw": 0.3122,
+        "away_win": 0.2554
+      },
+      "over_under": {
+        "over_1_5": 0.5656,
+        "over_2_5": 0.2957,
+        "over_3_5": 0.1249
+      },
+      "btts": {
+        "yes": 0.3648,
+        "no": 0.6352
+      },
+      "top_scores": [
+        {
+          "score": "1-0",
+          "probability": 0.1672
+        },
+        {
+          "score": "0-0",
+          "probability": 0.1499
+        },
+        {
+          "score": "1-1",
+          "probability": 0.1308
+        },
+        {
+          "score": "0-1",
+          "probability": 0.1173
+        },
+        {
+          "score": "2-0",
+          "probability": 0.0932
+        }
+      ]
+    },
+    "result": null,
+    "evaluation": null
+  },
   "564848": {
     "fixture_id": 564848,
     "date": "2027-02-07T00:00:00Z",
