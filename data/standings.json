@@ -84,15 +84,15 @@
       "tla": "SEV",
       "logo": "https://crests.football-data.org/559.png"
     },
-    "points": 22,
-    "played": 14,
-    "win": 6,
+    "points": 25,
+    "played": 15,
+    "win": 7,
     "draw": 4,
     "lose": 4,
-    "goals_for": 22,
-    "goals_against": 22,
-    "goal_diff": 0,
-    "form": "W,D,D,L,W"
+    "goals_for": 28,
+    "goals_against": 23,
+    "goal_diff": 5,
+    "form": "W,W,D,D,L"
   },
   {
     "rank": 6,
@@ -370,13 +370,13 @@
       "logo": "https://crests.football-data.org/84.png"
     },
     "points": 5,
-    "played": 14,
+    "played": 15,
     "win": 0,
     "draw": 5,
-    "lose": 9,
-    "goals_for": 12,
-    "goals_against": 28,
-    "goal_diff": -16,
-    "form": "L,L,L,L,D"
+    "lose": 10,
+    "goals_for": 13,
+    "goals_against": 34,
+    "goal_diff": -21,
+    "form": "L,L,L,L,L"
   }
 ]

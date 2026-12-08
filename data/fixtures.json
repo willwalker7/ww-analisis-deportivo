@@ -3753,7 +3753,7 @@
     "id": 564769,
     "date": "2026-12-07T20:00:00Z",
     "round": "Jornada 15",
-    "status": "NS",
+    "status": "FT",
     "elapsed": null,
     "home": {
       "id": 559,
@@ -3770,8 +3770,8 @@
       "logo": "https://crests.football-data.org/84.png"
     },
     "goals": {
-      "home": null,
-      "away": null
+      "home": 6,
+      "away": 1
     }
   },
   {
