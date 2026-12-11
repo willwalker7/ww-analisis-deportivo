@@ -7,67 +7,6 @@
   },
   "matches": [
     {
-      "fixture_id": 564783,
-      "date": "2026-12-11T20:00:00Z",
-      "round": "Jornada 16",
-      "home": {
-        "id": 285,
-        "name": "Elche",
-        "full_name": "Elche CF",
-        "tla": "ELC",
-        "logo": "https://crests.football-data.org/285.png"
-      },
-      "away": {
-        "id": 559,
-        "name": "Sevilla FC",
-        "full_name": "Sevilla FC",
-        "tla": "SEV",
-        "logo": "https://crests.football-data.org/559.png"
-      },
-      "prediction": {
-        "expected_goals": {
-          "home": 1.28,
-          "away": 1.87
-        },
-        "probabilities": {
-          "home_win": 0.2616,
-          "draw": 0.2259,
-          "away_win": 0.5125
-        },
-        "over_under": {
-          "over_1_5": 0.8219,
-          "over_2_5": 0.6092,
-          "over_3_5": 0.3859
-        },
-        "btts": {
-          "yes": 0.6103,
-          "no": 0.3897
-        },
-        "top_scores": [
-          {
-            "score": "1-1",
-            "probability": 0.1026
-          },
-          {
-            "score": "1-2",
-            "probability": 0.0959
-          },
-          {
-            "score": "0-1",
-            "probability": 0.0803
-          },
-          {
-            "score": "0-2",
-            "probability": 0.075
-          },
-          {
-            "score": "2-1",
-            "probability": 0.0656
-          }
-        ]
-      }
-    },
-    {
       "fixture_id": 564782,
       "date": "2026-12-12T13:00:00Z",
       "round": "Jornada 16",
