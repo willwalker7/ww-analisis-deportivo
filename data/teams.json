@@ -579,32 +579,32 @@
       "tla": "BET",
       "logo": "https://crests.football-data.org/90.png"
     },
-    "played": 15,
+    "played": 16,
     "wins": 9,
-    "draws": 3,
+    "draws": 4,
     "losses": 3,
-    "goals_for": 27,
-    "goals_against": 22,
-    "avg_goals_for": 1.8,
-    "avg_goals_against": 1.467,
-    "clean_sheets_rate": 0.4,
-    "failed_to_score_rate": 0.133,
-    "btts_rate": 0.533,
-    "over_2_5_rate": 0.4,
+    "goals_for": 28,
+    "goals_against": 23,
+    "avg_goals_for": 1.75,
+    "avg_goals_against": 1.438,
+    "clean_sheets_rate": 0.375,
+    "failed_to_score_rate": 0.125,
+    "btts_rate": 0.562,
+    "over_2_5_rate": 0.375,
     "form": [
-      "W",
       "W",
       "D",
       "L",
-      "W"
+      "W",
+      "D"
     ],
     "home": {
-      "played": 7,
+      "played": 8,
       "wins": 5,
-      "draws": 0,
+      "draws": 1,
       "losses": 2,
-      "goals_for": 12,
-      "goals_against": 9
+      "goals_for": 13,
+      "goals_against": 10
     },
     "away": {
       "played": 8,
@@ -711,24 +711,24 @@
       "tla": "SAN",
       "logo": "https://crests.football-data.org/5335.png"
     },
-    "played": 15,
+    "played": 16,
     "wins": 6,
-    "draws": 2,
+    "draws": 3,
     "losses": 7,
-    "goals_for": 24,
-    "goals_against": 35,
-    "avg_goals_for": 1.6,
-    "avg_goals_against": 2.333,
+    "goals_for": 25,
+    "goals_against": 36,
+    "avg_goals_for": 1.562,
+    "avg_goals_against": 2.25,
     "clean_sheets_rate": 0.0,
-    "failed_to_score_rate": 0.267,
-    "btts_rate": 0.733,
-    "over_2_5_rate": 0.867,
+    "failed_to_score_rate": 0.25,
+    "btts_rate": 0.75,
+    "over_2_5_rate": 0.812,
     "form": [
+      "W",
+      "W",
+      "W",
       "L",
-      "W",
-      "W",
-      "W",
-      "L"
+      "D"
     ],
     "home": {
       "played": 8,
@@ -739,12 +739,12 @@
       "goals_against": 15
     },
     "away": {
-      "played": 7,
+      "played": 8,
       "wins": 2,
-      "draws": 0,
+      "draws": 1,
       "losses": 5,
-      "goals_for": 9,
-      "goals_against": 20
+      "goals_for": 10,
+      "goals_against": 21
     }
   },
   {

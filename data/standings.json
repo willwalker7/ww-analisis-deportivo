@@ -65,15 +65,15 @@
       "tla": "BET",
       "logo": "https://crests.football-data.org/90.png"
     },
-    "points": 30,
-    "played": 15,
+    "points": 31,
+    "played": 16,
     "win": 9,
-    "draw": 3,
+    "draw": 4,
     "lose": 3,
-    "goals_for": 27,
-    "goals_against": 22,
+    "goals_for": 28,
+    "goals_against": 23,
     "goal_diff": 5,
-    "form": "W,L,D,W,W"
+    "form": "D,W,L,D,W"
   },
   {
     "rank": 5,
@@ -179,15 +179,15 @@
       "tla": "SAN",
       "logo": "https://crests.football-data.org/5335.png"
     },
-    "points": 20,
-    "played": 15,
+    "points": 21,
+    "played": 16,
     "win": 6,
-    "draw": 2,
+    "draw": 3,
     "lose": 7,
-    "goals_for": 24,
-    "goals_against": 35,
+    "goals_for": 25,
+    "goals_against": 36,
     "goal_diff": -11,
-    "form": "L,W,W,W,L"
+    "form": "D,L,W,W,W"
   },
   {
     "rank": 11,

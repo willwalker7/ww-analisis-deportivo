@@ -3903,7 +3903,7 @@
     "id": 564785,
     "date": "2026-12-12T20:00:00Z",
     "round": "Jornada 16",
-    "status": "LIVE",
+    "status": "FT",
     "elapsed": null,
     "home": {
       "id": 90,
@@ -3920,8 +3920,8 @@
       "logo": "https://crests.football-data.org/5335.png"
     },
     "goals": {
-      "home": 0,
-      "away": 0
+      "home": 1,
+      "away": 1
     }
   },
   {
