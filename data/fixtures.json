@@ -4003,7 +4003,7 @@
     "id": 564780,
     "date": "2026-12-13T20:00:00Z",
     "round": "Jornada 16",
-    "status": "NS",
+    "status": "FT",
     "elapsed": null,
     "home": {
       "id": 86,
@@ -4020,15 +4020,15 @@
       "logo": "https://crests.football-data.org/79.png"
     },
     "goals": {
-      "home": null,
-      "away": null
+      "home": 5,
+      "away": 0
     }
   },
   {
     "id": 564778,
     "date": "2026-12-14T20:00:00Z",
     "round": "Jornada 16",
-    "status": "NS",
+    "status": "FT",
     "elapsed": null,
     "home": {
       "id": 80,
@@ -4045,8 +4045,8 @@
       "logo": "https://crests.football-data.org/558.png"
     },
     "goals": {
-      "home": null,
-      "away": null
+      "home": 1,
+      "away": 1
     }
   },
   {

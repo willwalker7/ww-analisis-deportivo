@@ -183,24 +183,24 @@
       "tla": "CEL",
       "logo": "https://crests.football-data.org/558.png"
     },
-    "played": 15,
+    "played": 16,
     "wins": 2,
-    "draws": 7,
+    "draws": 8,
     "losses": 6,
-    "goals_for": 13,
-    "goals_against": 18,
-    "avg_goals_for": 0.867,
-    "avg_goals_against": 1.2,
-    "clean_sheets_rate": 0.4,
-    "failed_to_score_rate": 0.467,
-    "btts_rate": 0.467,
-    "over_2_5_rate": 0.467,
+    "goals_for": 14,
+    "goals_against": 19,
+    "avg_goals_for": 0.875,
+    "avg_goals_against": 1.188,
+    "clean_sheets_rate": 0.375,
+    "failed_to_score_rate": 0.438,
+    "btts_rate": 0.5,
+    "over_2_5_rate": 0.438,
     "form": [
-      "L",
       "D",
       "L",
       "L",
-      "L"
+      "L",
+      "D"
     ],
     "home": {
       "played": 8,
@@ -211,12 +211,12 @@
       "goals_against": 8
     },
     "away": {
-      "played": 7,
+      "played": 8,
       "wins": 0,
-      "draws": 4,
+      "draws": 5,
       "losses": 3,
-      "goals_for": 3,
-      "goals_against": 10
+      "goals_for": 4,
+      "goals_against": 11
     }
   },
   {
@@ -315,32 +315,32 @@
       "tla": "ESP",
       "logo": "https://crests.football-data.org/80.png"
     },
-    "played": 15,
+    "played": 16,
     "wins": 4,
-    "draws": 5,
+    "draws": 6,
     "losses": 6,
-    "goals_for": 16,
-    "goals_against": 16,
-    "avg_goals_for": 1.067,
-    "avg_goals_against": 1.067,
-    "clean_sheets_rate": 0.4,
-    "failed_to_score_rate": 0.2,
-    "btts_rate": 0.533,
-    "over_2_5_rate": 0.467,
+    "goals_for": 17,
+    "goals_against": 17,
+    "avg_goals_for": 1.062,
+    "avg_goals_against": 1.062,
+    "clean_sheets_rate": 0.375,
+    "failed_to_score_rate": 0.188,
+    "btts_rate": 0.562,
+    "over_2_5_rate": 0.438,
     "form": [
-      "W",
       "D",
       "W",
+      "D",
       "D",
       "D"
     ],
     "home": {
-      "played": 7,
+      "played": 8,
       "wins": 1,
-      "draws": 3,
+      "draws": 4,
       "losses": 3,
-      "goals_for": 6,
-      "goals_against": 7
+      "goals_for": 7,
+      "goals_against": 8
     },
     "away": {
       "played": 8,
@@ -491,24 +491,24 @@
       "tla": "OSA",
       "logo": "https://crests.football-data.org/79.png"
     },
-    "played": 15,
+    "played": 16,
     "wins": 5,
     "draws": 4,
-    "losses": 6,
+    "losses": 7,
     "goals_for": 16,
-    "goals_against": 24,
-    "avg_goals_for": 1.067,
-    "avg_goals_against": 1.6,
-    "clean_sheets_rate": 0.333,
-    "failed_to_score_rate": 0.267,
-    "btts_rate": 0.467,
-    "over_2_5_rate": 0.333,
+    "goals_against": 29,
+    "avg_goals_for": 1.0,
+    "avg_goals_against": 1.812,
+    "clean_sheets_rate": 0.312,
+    "failed_to_score_rate": 0.312,
+    "btts_rate": 0.438,
+    "over_2_5_rate": 0.375,
     "form": [
-      "L",
       "D",
       "W",
       "D",
-      "W"
+      "W",
+      "L"
     ],
     "home": {
       "played": 8,
@@ -519,12 +519,12 @@
       "goals_against": 4
     },
     "away": {
-      "played": 7,
+      "played": 8,
       "wins": 1,
       "draws": 1,
-      "losses": 5,
+      "losses": 6,
       "goals_for": 8,
-      "goals_against": 20
+      "goals_against": 25
     }
   },
   {
@@ -623,31 +623,31 @@
       "tla": "RMA",
       "logo": "https://crests.football-data.org/86.png"
     },
-    "played": 16,
-    "wins": 12,
+    "played": 17,
+    "wins": 13,
     "draws": 1,
     "losses": 3,
-    "goals_for": 39,
+    "goals_for": 44,
     "goals_against": 14,
-    "avg_goals_for": 2.438,
-    "avg_goals_against": 0.875,
-    "clean_sheets_rate": 0.312,
-    "failed_to_score_rate": 0.062,
-    "btts_rate": 0.625,
-    "over_2_5_rate": 0.812,
+    "avg_goals_for": 2.588,
+    "avg_goals_against": 0.824,
+    "clean_sheets_rate": 0.353,
+    "failed_to_score_rate": 0.059,
+    "btts_rate": 0.588,
+    "over_2_5_rate": 0.824,
     "form": [
-      "W",
       "W",
       "L",
       "W",
-      "D"
+      "D",
+      "W"
     ],
     "home": {
-      "played": 7,
-      "wins": 6,
+      "played": 8,
+      "wins": 7,
       "draws": 0,
       "losses": 1,
-      "goals_for": 20,
+      "goals_for": 25,
       "goals_against": 6
     },
     "away": {

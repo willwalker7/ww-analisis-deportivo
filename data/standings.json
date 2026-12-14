@@ -27,15 +27,15 @@
       "tla": "RMA",
       "logo": "https://crests.football-data.org/86.png"
     },
-    "points": 37,
-    "played": 16,
-    "win": 12,
+    "points": 40,
+    "played": 17,
+    "win": 13,
     "draw": 1,
     "lose": 3,
-    "goals_for": 39,
+    "goals_for": 44,
     "goals_against": 14,
-    "goal_diff": 25,
-    "form": "D,W,L,W,W"
+    "goal_diff": 30,
+    "form": "W,D,W,L,W"
   },
   {
     "rank": 3,
@@ -218,17 +218,36 @@
       "logo": "https://crests.football-data.org/79.png"
     },
     "points": 19,
-    "played": 15,
+    "played": 16,
     "win": 5,
     "draw": 4,
-    "lose": 6,
+    "lose": 7,
     "goals_for": 16,
-    "goals_against": 24,
-    "goal_diff": -8,
-    "form": "W,D,W,D,L"
+    "goals_against": 29,
+    "goal_diff": -13,
+    "form": "L,W,D,W,D"
   },
   {
     "rank": 13,
+    "team": {
+      "id": 80,
+      "name": "Espanyol",
+      "full_name": "RCD Espanyol de Barcelona",
+      "tla": "ESP",
+      "logo": "https://crests.football-data.org/80.png"
+    },
+    "points": 18,
+    "played": 16,
+    "win": 4,
+    "draw": 6,
+    "lose": 6,
+    "goals_for": 17,
+    "goals_against": 17,
+    "goal_diff": 0,
+    "form": "D,D,D,W,D"
+  },
+  {
+    "rank": 14,
     "team": {
       "id": 87,
       "name": "Rayo Vallecano",
@@ -245,25 +264,6 @@
     "goals_against": 30,
     "goal_diff": -12,
     "form": "L,L,W,W,L"
-  },
-  {
-    "rank": 14,
-    "team": {
-      "id": 80,
-      "name": "Espanyol",
-      "full_name": "RCD Espanyol de Barcelona",
-      "tla": "ESP",
-      "logo": "https://crests.football-data.org/80.png"
-    },
-    "points": 17,
-    "played": 15,
-    "win": 4,
-    "draw": 5,
-    "lose": 6,
-    "goals_for": 16,
-    "goals_against": 16,
-    "goal_diff": 0,
-    "form": "D,D,W,D,W"
   },
   {
     "rank": 15,
@@ -293,15 +293,15 @@
       "tla": "CEL",
       "logo": "https://crests.football-data.org/558.png"
     },
-    "points": 13,
-    "played": 15,
+    "points": 14,
+    "played": 16,
     "win": 2,
-    "draw": 7,
+    "draw": 8,
     "lose": 6,
-    "goals_for": 13,
-    "goals_against": 18,
+    "goals_for": 14,
+    "goals_against": 19,
     "goal_diff": -5,
-    "form": "L,L,L,D,L"
+    "form": "D,L,L,L,D"
   },
   {
     "rank": 17,
