@@ -4028,7 +4028,7 @@
     "id": 564778,
     "date": "2026-12-14T20:00:00Z",
     "round": "Jornada 16",
-    "status": "NS",
+    "status": "FT",
     "elapsed": null,
     "home": {
       "id": 80,
@@ -4045,8 +4045,8 @@
       "logo": "https://crests.football-data.org/558.png"
     },
     "goals": {
-      "home": null,
-      "away": null
+      "home": 1,
+      "away": 1
     }
   },
   {
@@ -4550,33 +4550,8 @@
     }
   },
   {
-    "id": 564808,
-    "date": "2027-01-10T00:00:00Z",
-    "round": "Jornada 19",
-    "status": "NS",
-    "elapsed": null,
-    "home": {
-      "id": 77,
-      "name": "Athletic",
-      "full_name": "Athletic Club",
-      "tla": "ATH",
-      "logo": "https://crests.football-data.org/77.png"
-    },
-    "away": {
-      "id": 94,
-      "name": "Villarreal",
-      "full_name": "Villarreal CF",
-      "tla": "VIL",
-      "logo": "https://crests.football-data.org/94.png"
-    },
-    "goals": {
-      "home": null,
-      "away": null
-    }
-  },
-  {
     "id": 564809,
-    "date": "2027-01-10T00:00:00Z",
+    "date": "2027-01-08T20:00:00Z",
     "round": "Jornada 19",
     "status": "NS",
     "elapsed": null,
@@ -4600,83 +4575,8 @@
     }
   },
   {
-    "id": 564810,
-    "date": "2027-01-10T00:00:00Z",
-    "round": "Jornada 19",
-    "status": "NS",
-    "elapsed": null,
-    "home": {
-      "id": 86,
-      "name": "Real Madrid",
-      "full_name": "Real Madrid CF",
-      "tla": "RMA",
-      "logo": "https://crests.football-data.org/86.png"
-    },
-    "away": {
-      "id": 88,
-      "name": "Levante",
-      "full_name": "Levante UD",
-      "tla": "LEV",
-      "logo": "https://crests.football-data.org/88.png"
-    },
-    "goals": {
-      "home": null,
-      "away": null
-    }
-  },
-  {
-    "id": 564811,
-    "date": "2027-01-10T00:00:00Z",
-    "round": "Jornada 19",
-    "status": "NS",
-    "elapsed": null,
-    "home": {
-      "id": 79,
-      "name": "Osasuna",
-      "full_name": "CA Osasuna",
-      "tla": "OSA",
-      "logo": "https://crests.football-data.org/79.png"
-    },
-    "away": {
-      "id": 81,
-      "name": "Barça",
-      "full_name": "FC Barcelona",
-      "tla": "FCB",
-      "logo": "https://crests.football-data.org/81.png"
-    },
-    "goals": {
-      "home": null,
-      "away": null
-    }
-  },
-  {
-    "id": 564812,
-    "date": "2027-01-10T00:00:00Z",
-    "round": "Jornada 19",
-    "status": "NS",
-    "elapsed": null,
-    "home": {
-      "id": 560,
-      "name": "Deportivo",
-      "full_name": "RC Deportivo La Coruña",
-      "tla": "DEP",
-      "logo": "https://crests.football-data.org/560.png"
-    },
-    "away": {
-      "id": 87,
-      "name": "Rayo Vallecano",
-      "full_name": "Rayo Vallecano de Madrid",
-      "tla": "RAY",
-      "logo": "https://crests.football-data.org/87.png"
-    },
-    "goals": {
-      "home": null,
-      "away": null
-    }
-  },
-  {
     "id": 564813,
-    "date": "2027-01-10T00:00:00Z",
+    "date": "2027-01-09T13:00:00Z",
     "round": "Jornada 19",
     "status": "NS",
     "elapsed": null,
@@ -4700,8 +4600,83 @@
     }
   },
   {
+    "id": 564812,
+    "date": "2027-01-09T15:15:00Z",
+    "round": "Jornada 19",
+    "status": "NS",
+    "elapsed": null,
+    "home": {
+      "id": 560,
+      "name": "Deportivo",
+      "full_name": "RC Deportivo La Coruña",
+      "tla": "DEP",
+      "logo": "https://crests.football-data.org/560.png"
+    },
+    "away": {
+      "id": 87,
+      "name": "Rayo Vallecano",
+      "full_name": "Rayo Vallecano de Madrid",
+      "tla": "RAY",
+      "logo": "https://crests.football-data.org/87.png"
+    },
+    "goals": {
+      "home": null,
+      "away": null
+    }
+  },
+  {
+    "id": 564817,
+    "date": "2027-01-09T17:30:00Z",
+    "round": "Jornada 19",
+    "status": "NS",
+    "elapsed": null,
+    "home": {
+      "id": 95,
+      "name": "Valencia",
+      "full_name": "Valencia CF",
+      "tla": "VAL",
+      "logo": "https://crests.football-data.org/95.png"
+    },
+    "away": {
+      "id": 84,
+      "name": "Málaga",
+      "full_name": "Málaga CF",
+      "tla": "MAL",
+      "logo": "https://crests.football-data.org/84.png"
+    },
+    "goals": {
+      "home": null,
+      "away": null
+    }
+  },
+  {
+    "id": 564810,
+    "date": "2027-01-09T20:00:00Z",
+    "round": "Jornada 19",
+    "status": "NS",
+    "elapsed": null,
+    "home": {
+      "id": 86,
+      "name": "Real Madrid",
+      "full_name": "Real Madrid CF",
+      "tla": "RMA",
+      "logo": "https://crests.football-data.org/86.png"
+    },
+    "away": {
+      "id": 88,
+      "name": "Levante",
+      "full_name": "Levante UD",
+      "tla": "LEV",
+      "logo": "https://crests.football-data.org/88.png"
+    },
+    "goals": {
+      "home": null,
+      "away": null
+    }
+  },
+  {
     "id": 564814,
-    "date": "2027-01-10T00:00:00Z",
+    "date": "2027-01-10T13:00:00Z",
     "round": "Jornada 19",
     "status": "NS",
     "elapsed": null,
@@ -4725,33 +4700,8 @@
     }
   },
   {
-    "id": 564815,
-    "date": "2027-01-10T00:00:00Z",
-    "round": "Jornada 19",
-    "status": "NS",
-    "elapsed": null,
-    "home": {
-      "id": 559,
-      "name": "Sevilla FC",
-      "full_name": "Sevilla FC",
-      "tla": "SEV",
-      "logo": "https://crests.football-data.org/559.png"
-    },
-    "away": {
-      "id": 558,
-      "name": "Celta",
-      "full_name": "RC Celta de Vigo",
-      "tla": "CEL",
-      "logo": "https://crests.football-data.org/558.png"
-    },
-    "goals": {
-      "home": null,
-      "away": null
-    }
-  },
-  {
     "id": 564816,
-    "date": "2027-01-10T00:00:00Z",
+    "date": "2027-01-10T15:15:00Z",
     "round": "Jornada 19",
     "status": "NS",
     "elapsed": null,
@@ -4775,24 +4725,74 @@
     }
   },
   {
-    "id": 564817,
-    "date": "2027-01-10T00:00:00Z",
+    "id": 564808,
+    "date": "2027-01-10T17:30:00Z",
     "round": "Jornada 19",
     "status": "NS",
     "elapsed": null,
     "home": {
-      "id": 95,
-      "name": "Valencia",
-      "full_name": "Valencia CF",
-      "tla": "VAL",
-      "logo": "https://crests.football-data.org/95.png"
+      "id": 77,
+      "name": "Athletic",
+      "full_name": "Athletic Club",
+      "tla": "ATH",
+      "logo": "https://crests.football-data.org/77.png"
     },
     "away": {
-      "id": 84,
-      "name": "Málaga",
-      "full_name": "Málaga CF",
-      "tla": "MAL",
-      "logo": "https://crests.football-data.org/84.png"
+      "id": 94,
+      "name": "Villarreal",
+      "full_name": "Villarreal CF",
+      "tla": "VIL",
+      "logo": "https://crests.football-data.org/94.png"
+    },
+    "goals": {
+      "home": null,
+      "away": null
+    }
+  },
+  {
+    "id": 564811,
+    "date": "2027-01-10T20:00:00Z",
+    "round": "Jornada 19",
+    "status": "NS",
+    "elapsed": null,
+    "home": {
+      "id": 79,
+      "name": "Osasuna",
+      "full_name": "CA Osasuna",
+      "tla": "OSA",
+      "logo": "https://crests.football-data.org/79.png"
+    },
+    "away": {
+      "id": 81,
+      "name": "Barça",
+      "full_name": "FC Barcelona",
+      "tla": "FCB",
+      "logo": "https://crests.football-data.org/81.png"
+    },
+    "goals": {
+      "home": null,
+      "away": null
+    }
+  },
+  {
+    "id": 564815,
+    "date": "2027-01-11T20:00:00Z",
+    "round": "Jornada 19",
+    "status": "NS",
+    "elapsed": null,
+    "home": {
+      "id": 559,
+      "name": "Sevilla FC",
+      "full_name": "Sevilla FC",
+      "tla": "SEV",
+      "logo": "https://crests.football-data.org/559.png"
+    },
+    "away": {
+      "id": 558,
+      "name": "Celta",
+      "full_name": "RC Celta de Vigo",
+      "tla": "CEL",
+      "logo": "https://crests.football-data.org/558.png"
     },
     "goals": {
       "home": null,
