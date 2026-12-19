@@ -139,18 +139,18 @@
       "tla": "FCB",
       "logo": "https://crests.football-data.org/81.png"
     },
-    "played": 17,
-    "wins": 16,
+    "played": 18,
+    "wins": 17,
     "draws": 0,
     "losses": 1,
-    "goals_for": 68,
+    "goals_for": 71,
     "goals_against": 18,
-    "avg_goals_for": 4.0,
-    "avg_goals_against": 1.059,
-    "clean_sheets_rate": 0.294,
+    "avg_goals_for": 3.944,
+    "avg_goals_against": 1.0,
+    "clean_sheets_rate": 0.333,
     "failed_to_score_rate": 0.0,
-    "btts_rate": 0.706,
-    "over_2_5_rate": 0.941,
+    "btts_rate": 0.667,
+    "over_2_5_rate": 0.944,
     "form": [
       "W",
       "W",
@@ -159,11 +159,11 @@
       "W"
     ],
     "home": {
-      "played": 9,
-      "wins": 8,
+      "played": 10,
+      "wins": 9,
       "draws": 0,
       "losses": 1,
-      "goals_for": 33,
+      "goals_for": 36,
       "goals_against": 11
     },
     "away": {
@@ -491,32 +491,32 @@
       "tla": "OSA",
       "logo": "https://crests.football-data.org/79.png"
     },
-    "played": 16,
+    "played": 17,
     "wins": 5,
     "draws": 4,
-    "losses": 7,
-    "goals_for": 16,
-    "goals_against": 29,
+    "losses": 8,
+    "goals_for": 17,
+    "goals_against": 32,
     "avg_goals_for": 1.0,
-    "avg_goals_against": 1.812,
-    "clean_sheets_rate": 0.312,
-    "failed_to_score_rate": 0.312,
-    "btts_rate": 0.438,
-    "over_2_5_rate": 0.375,
+    "avg_goals_against": 1.882,
+    "clean_sheets_rate": 0.294,
+    "failed_to_score_rate": 0.294,
+    "btts_rate": 0.471,
+    "over_2_5_rate": 0.412,
     "form": [
-      "D",
       "W",
       "D",
       "W",
+      "L",
       "L"
     ],
     "home": {
-      "played": 8,
+      "played": 9,
       "wins": 4,
       "draws": 3,
-      "losses": 1,
-      "goals_for": 8,
-      "goals_against": 4
+      "losses": 2,
+      "goals_for": 9,
+      "goals_against": 7
     },
     "away": {
       "played": 8,
@@ -667,24 +667,24 @@
       "tla": "RSO",
       "logo": "https://crests.football-data.org/92.png"
     },
-    "played": 17,
+    "played": 18,
     "wins": 8,
     "draws": 1,
-    "losses": 8,
+    "losses": 9,
     "goals_for": 28,
-    "goals_against": 34,
-    "avg_goals_for": 1.647,
-    "avg_goals_against": 2.0,
-    "clean_sheets_rate": 0.176,
-    "failed_to_score_rate": 0.235,
-    "btts_rate": 0.647,
-    "over_2_5_rate": 0.765,
+    "goals_against": 37,
+    "avg_goals_for": 1.556,
+    "avg_goals_against": 2.056,
+    "clean_sheets_rate": 0.167,
+    "failed_to_score_rate": 0.278,
+    "btts_rate": 0.611,
+    "over_2_5_rate": 0.778,
     "form": [
       "L",
       "L",
       "L",
-      "L",
-      "W"
+      "W",
+      "L"
     ],
     "home": {
       "played": 9,
@@ -695,12 +695,12 @@
       "goals_against": 15
     },
     "away": {
-      "played": 8,
+      "played": 9,
       "wins": 3,
       "draws": 0,
-      "losses": 5,
+      "losses": 6,
       "goals_for": 16,
-      "goals_against": 19
+      "goals_against": 22
     }
   },
   {
@@ -843,21 +843,21 @@
       "tla": "VIL",
       "logo": "https://crests.football-data.org/94.png"
     },
-    "played": 16,
-    "wins": 7,
+    "played": 17,
+    "wins": 8,
     "draws": 3,
     "losses": 6,
-    "goals_for": 26,
-    "goals_against": 20,
-    "avg_goals_for": 1.625,
-    "avg_goals_against": 1.25,
-    "clean_sheets_rate": 0.188,
-    "failed_to_score_rate": 0.25,
-    "btts_rate": 0.625,
-    "over_2_5_rate": 0.625,
+    "goals_for": 29,
+    "goals_against": 21,
+    "avg_goals_for": 1.706,
+    "avg_goals_against": 1.235,
+    "clean_sheets_rate": 0.176,
+    "failed_to_score_rate": 0.235,
+    "btts_rate": 0.647,
+    "over_2_5_rate": 0.647,
     "form": [
-      "W",
       "L",
+      "W",
       "W",
       "W",
       "W"
@@ -871,12 +871,12 @@
       "goals_against": 8
     },
     "away": {
-      "played": 8,
-      "wins": 3,
+      "played": 9,
+      "wins": 4,
       "draws": 2,
       "losses": 3,
-      "goals_for": 13,
-      "goals_against": 12
+      "goals_for": 16,
+      "goals_against": 13
     }
   }
 ]
