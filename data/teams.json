@@ -315,24 +315,24 @@
       "tla": "ESP",
       "logo": "https://crests.football-data.org/80.png"
     },
-    "played": 16,
-    "wins": 4,
+    "played": 17,
+    "wins": 5,
     "draws": 6,
     "losses": 6,
-    "goals_for": 17,
+    "goals_for": 19,
     "goals_against": 17,
-    "avg_goals_for": 1.062,
-    "avg_goals_against": 1.062,
-    "clean_sheets_rate": 0.375,
-    "failed_to_score_rate": 0.188,
-    "btts_rate": 0.562,
-    "over_2_5_rate": 0.438,
+    "avg_goals_for": 1.118,
+    "avg_goals_against": 1.0,
+    "clean_sheets_rate": 0.412,
+    "failed_to_score_rate": 0.176,
+    "btts_rate": 0.529,
+    "over_2_5_rate": 0.412,
     "form": [
-      "D",
       "W",
       "D",
       "D",
-      "D"
+      "D",
+      "W"
     ],
     "home": {
       "played": 8,
@@ -343,11 +343,11 @@
       "goals_against": 8
     },
     "away": {
-      "played": 8,
-      "wins": 3,
+      "played": 9,
+      "wins": 4,
       "draws": 2,
       "losses": 3,
-      "goals_for": 10,
+      "goals_for": 12,
       "goals_against": 9
     }
   },
@@ -799,32 +799,32 @@
       "tla": "VAL",
       "logo": "https://crests.football-data.org/95.png"
     },
-    "played": 16,
+    "played": 17,
     "wins": 4,
     "draws": 5,
-    "losses": 7,
+    "losses": 8,
     "goals_for": 15,
-    "goals_against": 23,
-    "avg_goals_for": 0.938,
-    "avg_goals_against": 1.438,
-    "clean_sheets_rate": 0.375,
-    "failed_to_score_rate": 0.375,
-    "btts_rate": 0.375,
-    "over_2_5_rate": 0.5,
+    "goals_against": 25,
+    "avg_goals_for": 0.882,
+    "avg_goals_against": 1.471,
+    "clean_sheets_rate": 0.353,
+    "failed_to_score_rate": 0.412,
+    "btts_rate": 0.353,
+    "over_2_5_rate": 0.471,
     "form": [
-      "L",
       "W",
       "D",
       "W",
-      "D"
+      "D",
+      "L"
     ],
     "home": {
-      "played": 8,
+      "played": 9,
       "wins": 0,
       "draws": 3,
-      "losses": 5,
+      "losses": 6,
       "goals_for": 4,
-      "goals_against": 15
+      "goals_against": 17
     },
     "away": {
       "played": 8,

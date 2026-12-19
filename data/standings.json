@@ -154,6 +154,25 @@
   {
     "rank": 9,
     "team": {
+      "id": 80,
+      "name": "Espanyol",
+      "full_name": "RCD Espanyol de Barcelona",
+      "tla": "ESP",
+      "logo": "https://crests.football-data.org/80.png"
+    },
+    "points": 21,
+    "played": 17,
+    "win": 5,
+    "draw": 6,
+    "lose": 6,
+    "goals_for": 19,
+    "goals_against": 17,
+    "goal_diff": 2,
+    "form": "W,D,D,D,W"
+  },
+  {
+    "rank": 10,
+    "team": {
       "id": 263,
       "name": "Alavés",
       "full_name": "Deportivo Alavés",
@@ -171,7 +190,7 @@
     "form": "D,D,W,W,D"
   },
   {
-    "rank": 10,
+    "rank": 11,
     "team": {
       "id": 5335,
       "name": "Santander",
@@ -190,7 +209,7 @@
     "form": "L,D,L,W,W"
   },
   {
-    "rank": 11,
+    "rank": 12,
     "team": {
       "id": 560,
       "name": "Deportivo",
@@ -209,7 +228,7 @@
     "form": "D,W,L,L,D"
   },
   {
-    "rank": 12,
+    "rank": 13,
     "team": {
       "id": 79,
       "name": "Osasuna",
@@ -226,25 +245,6 @@
     "goals_against": 29,
     "goal_diff": -13,
     "form": "L,W,D,W,D"
-  },
-  {
-    "rank": 13,
-    "team": {
-      "id": 80,
-      "name": "Espanyol",
-      "full_name": "RCD Espanyol de Barcelona",
-      "tla": "ESP",
-      "logo": "https://crests.football-data.org/80.png"
-    },
-    "points": 18,
-    "played": 16,
-    "win": 4,
-    "draw": 6,
-    "lose": 6,
-    "goals_for": 17,
-    "goals_against": 17,
-    "goal_diff": 0,
-    "form": "D,D,D,W,D"
   },
   {
     "rank": 14,
@@ -275,14 +275,14 @@
       "logo": "https://crests.football-data.org/95.png"
     },
     "points": 17,
-    "played": 16,
+    "played": 17,
     "win": 4,
     "draw": 5,
-    "lose": 7,
+    "lose": 8,
     "goals_for": 15,
-    "goals_against": 23,
-    "goal_diff": -8,
-    "form": "D,W,D,W,L"
+    "goals_against": 25,
+    "goal_diff": -10,
+    "form": "L,D,W,D,W"
   },
   {
     "rank": 16,
