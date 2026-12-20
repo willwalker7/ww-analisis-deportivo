@@ -27,15 +27,15 @@
       "tla": "RMA",
       "logo": "https://crests.football-data.org/86.png"
     },
-    "points": 40,
-    "played": 17,
-    "win": 13,
+    "points": 43,
+    "played": 18,
+    "win": 14,
     "draw": 1,
     "lose": 3,
-    "goals_for": 44,
+    "goals_for": 47,
     "goals_against": 14,
-    "goal_diff": 30,
-    "form": "W,D,W,L,W"
+    "goal_diff": 33,
+    "form": "W,W,D,W,L"
   },
   {
     "rank": 3,
@@ -46,15 +46,15 @@
       "tla": "ATL",
       "logo": "https://crests.football-data.org/78.png"
     },
-    "points": 35,
-    "played": 17,
-    "win": 11,
+    "points": 38,
+    "played": 18,
+    "win": 12,
     "draw": 2,
     "lose": 4,
-    "goals_for": 37,
+    "goals_for": 39,
     "goals_against": 22,
-    "goal_diff": 15,
-    "form": "D,L,L,W,W"
+    "goal_diff": 17,
+    "form": "W,D,L,L,W"
   },
   {
     "rank": 4,
@@ -154,6 +154,25 @@
   {
     "rank": 9,
     "team": {
+      "id": 263,
+      "name": "Alavés",
+      "full_name": "Deportivo Alavés",
+      "tla": "ALA",
+      "logo": "https://crests.football-data.org/263.png"
+    },
+    "points": 24,
+    "played": 17,
+    "win": 6,
+    "draw": 6,
+    "lose": 5,
+    "goals_for": 27,
+    "goals_against": 24,
+    "goal_diff": 3,
+    "form": "W,D,D,W,W"
+  },
+  {
+    "rank": 10,
+    "team": {
       "id": 80,
       "name": "Espanyol",
       "full_name": "RCD Espanyol de Barcelona",
@@ -169,25 +188,6 @@
     "goals_against": 17,
     "goal_diff": 2,
     "form": "W,D,D,D,W"
-  },
-  {
-    "rank": 10,
-    "team": {
-      "id": 263,
-      "name": "Alavés",
-      "full_name": "Deportivo Alavés",
-      "tla": "ALA",
-      "logo": "https://crests.football-data.org/263.png"
-    },
-    "points": 21,
-    "played": 16,
-    "win": 5,
-    "draw": 6,
-    "lose": 5,
-    "goals_for": 25,
-    "goals_against": 24,
-    "goal_diff": 1,
-    "form": "D,D,W,W,D"
   },
   {
     "rank": 11,
@@ -237,14 +237,14 @@
       "logo": "https://crests.football-data.org/560.png"
     },
     "points": 19,
-    "played": 16,
+    "played": 17,
     "win": 4,
     "draw": 7,
-    "lose": 5,
+    "lose": 6,
     "goals_for": 20,
-    "goals_against": 24,
-    "goal_diff": -4,
-    "form": "D,W,L,L,D"
+    "goals_against": 27,
+    "goal_diff": -7,
+    "form": "L,D,W,L,L"
   },
   {
     "rank": 14,
@@ -287,6 +287,25 @@
   {
     "rank": 16,
     "team": {
+      "id": 82,
+      "name": "Getafe",
+      "full_name": "Getafe CF",
+      "tla": "GET",
+      "logo": "https://crests.football-data.org/82.png"
+    },
+    "points": 16,
+    "played": 17,
+    "win": 4,
+    "draw": 4,
+    "lose": 9,
+    "goals_for": 9,
+    "goals_against": 26,
+    "goal_diff": -17,
+    "form": "W,L,L,D,L"
+  },
+  {
+    "rank": 17,
+    "team": {
       "id": 558,
       "name": "Celta",
       "full_name": "RC Celta de Vigo",
@@ -294,17 +313,17 @@
       "logo": "https://crests.football-data.org/558.png"
     },
     "points": 14,
-    "played": 16,
+    "played": 17,
     "win": 2,
     "draw": 8,
-    "lose": 6,
+    "lose": 7,
     "goals_for": 14,
-    "goals_against": 19,
-    "goal_diff": -5,
-    "form": "D,L,L,L,D"
+    "goals_against": 21,
+    "goal_diff": -7,
+    "form": "L,D,L,L,L"
   },
   {
-    "rank": 17,
+    "rank": 18,
     "team": {
       "id": 88,
       "name": "Levante",
@@ -313,33 +332,14 @@
       "logo": "https://crests.football-data.org/88.png"
     },
     "points": 13,
-    "played": 16,
+    "played": 17,
     "win": 2,
     "draw": 7,
-    "lose": 7,
+    "lose": 8,
     "goals_for": 22,
-    "goals_against": 30,
-    "goal_diff": -8,
-    "form": "D,L,L,D,D"
-  },
-  {
-    "rank": 18,
-    "team": {
-      "id": 82,
-      "name": "Getafe",
-      "full_name": "Getafe CF",
-      "tla": "GET",
-      "logo": "https://crests.football-data.org/82.png"
-    },
-    "points": 13,
-    "played": 16,
-    "win": 3,
-    "draw": 4,
-    "lose": 9,
-    "goals_for": 8,
-    "goals_against": 26,
-    "goal_diff": -18,
-    "form": "L,L,D,L,L"
+    "goals_against": 31,
+    "goal_diff": -9,
+    "form": "L,D,L,L,D"
   },
   {
     "rank": 19,
@@ -351,14 +351,14 @@
       "logo": "https://crests.football-data.org/285.png"
     },
     "points": 12,
-    "played": 16,
+    "played": 17,
     "win": 2,
     "draw": 6,
-    "lose": 8,
+    "lose": 9,
     "goals_for": 17,
-    "goals_against": 26,
-    "goal_diff": -9,
-    "form": "D,L,L,D,L"
+    "goals_against": 28,
+    "goal_diff": -11,
+    "form": "L,D,L,L,D"
   },
   {
     "rank": 20,
