@@ -192,6 +192,25 @@
   {
     "rank": 11,
     "team": {
+      "id": 87,
+      "name": "Rayo Vallecano",
+      "full_name": "Rayo Vallecano de Madrid",
+      "tla": "RAY",
+      "logo": "https://crests.football-data.org/87.png"
+    },
+    "points": 21,
+    "played": 17,
+    "win": 6,
+    "draw": 3,
+    "lose": 8,
+    "goals_for": 21,
+    "goals_against": 32,
+    "goal_diff": -11,
+    "form": "W,L,L,W,W"
+  },
+  {
+    "rank": 12,
+    "team": {
       "id": 5335,
       "name": "Santander",
       "full_name": "Real Racing Club de Santander",
@@ -209,7 +228,7 @@
     "form": "L,D,L,W,W"
   },
   {
-    "rank": 12,
+    "rank": 13,
     "team": {
       "id": 560,
       "name": "Deportivo",
@@ -228,7 +247,7 @@
     "form": "D,W,L,L,D"
   },
   {
-    "rank": 13,
+    "rank": 14,
     "team": {
       "id": 79,
       "name": "Osasuna",
@@ -245,25 +264,6 @@
     "goals_against": 32,
     "goal_diff": -15,
     "form": "L,L,W,D,W"
-  },
-  {
-    "rank": 14,
-    "team": {
-      "id": 87,
-      "name": "Rayo Vallecano",
-      "full_name": "Rayo Vallecano de Madrid",
-      "tla": "RAY",
-      "logo": "https://crests.football-data.org/87.png"
-    },
-    "points": 18,
-    "played": 16,
-    "win": 5,
-    "draw": 3,
-    "lose": 8,
-    "goals_for": 18,
-    "goals_against": 30,
-    "goal_diff": -12,
-    "form": "L,L,W,W,L"
   },
   {
     "rank": 15,
@@ -370,13 +370,13 @@
       "logo": "https://crests.football-data.org/84.png"
     },
     "points": 5,
-    "played": 16,
+    "played": 17,
     "win": 0,
     "draw": 5,
-    "lose": 11,
-    "goals_for": 13,
-    "goals_against": 40,
-    "goal_diff": -27,
+    "lose": 12,
+    "goals_for": 15,
+    "goals_against": 43,
+    "goal_diff": -28,
     "form": "L,L,L,L,L"
   }
 ]
