@@ -4153,7 +4153,7 @@
     "id": 564795,
     "date": "2026-12-20T13:00:00Z",
     "round": "Jornada 17",
-    "status": "FT",
+    "status": "NS",
     "elapsed": null,
     "home": {
       "id": 87,
@@ -4170,15 +4170,15 @@
       "logo": "https://crests.football-data.org/84.png"
     },
     "goals": {
-      "home": 3,
-      "away": 2
+      "home": null,
+      "away": null
     }
   },
   {
     "id": 564794,
     "date": "2026-12-20T15:15:00Z",
     "round": "Jornada 17",
-    "status": "LIVE",
+    "status": "NS",
     "elapsed": null,
     "home": {
       "id": 558,
@@ -4195,8 +4195,8 @@
       "logo": "https://crests.football-data.org/78.png"
     },
     "goals": {
-      "home": 0,
-      "away": 0
+      "home": null,
+      "away": null
     }
   },
   {

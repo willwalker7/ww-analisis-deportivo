@@ -7,11 +7,11 @@
     "accuracy_over_2_5": 0.6034
   },
   "backtest": {
-    "matches": 137,
-    "accuracy_1x2": 0.4964,
-    "avg_brier": 0.591,
-    "avg_log_loss": 0.9925,
-    "accuracy_over_2_5": 0.5985,
+    "matches": 136,
+    "accuracy_1x2": 0.4926,
+    "avg_brier": 0.5931,
+    "avg_log_loss": 0.9955,
+    "accuracy_over_2_5": 0.5956,
     "note": "Simulación retrospectiva: cada partido se predice solo con los anteriores."
   }
 }
