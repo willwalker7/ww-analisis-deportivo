@@ -5218,6 +5218,636 @@
     "result": null,
     "evaluation": null
   },
+  "564809": {
+    "fixture_id": 564809,
+    "date": "2027-01-08T20:00:00Z",
+    "round": "Jornada 19",
+    "home": {
+      "id": 285,
+      "name": "Elche",
+      "full_name": "Elche CF",
+      "tla": "ELC",
+      "logo": "https://crests.football-data.org/285.png"
+    },
+    "away": {
+      "id": 82,
+      "name": "Getafe",
+      "full_name": "Getafe CF",
+      "tla": "GET",
+      "logo": "https://crests.football-data.org/82.png"
+    },
+    "prediction": {
+      "expected_goals": {
+        "home": 1.16,
+        "away": 0.78
+      },
+      "probabilities": {
+        "home_win": 0.4472,
+        "draw": 0.3062,
+        "away_win": 0.2466
+      },
+      "over_under": {
+        "over_1_5": 0.5776,
+        "over_2_5": 0.3072,
+        "over_3_5": 0.1323
+      },
+      "btts": {
+        "yes": 0.3718,
+        "no": 0.6282
+      },
+      "top_scores": [
+        {
+          "score": "1-0",
+          "probability": 0.1668
+        },
+        {
+          "score": "0-0",
+          "probability": 0.1437
+        },
+        {
+          "score": "1-1",
+          "probability": 0.13
+        },
+        {
+          "score": "0-1",
+          "probability": 0.112
+        },
+        {
+          "score": "2-0",
+          "probability": 0.0968
+        }
+      ]
+    },
+    "result": null,
+    "evaluation": null
+  },
+  "564813": {
+    "fixture_id": 564813,
+    "date": "2027-01-09T13:00:00Z",
+    "round": "Jornada 19",
+    "home": {
+      "id": 78,
+      "name": "Atleti",
+      "full_name": "Club Atlético de Madrid",
+      "tla": "ATL",
+      "logo": "https://crests.football-data.org/78.png"
+    },
+    "away": {
+      "id": 5335,
+      "name": "Santander",
+      "full_name": "Real Racing Club de Santander",
+      "tla": "SAN",
+      "logo": "https://crests.football-data.org/5335.png"
+    },
+    "prediction": {
+      "expected_goals": {
+        "home": 2.85,
+        "away": 1.25
+      },
+      "probabilities": {
+        "home_win": 0.7042,
+        "draw": 0.1545,
+        "away_win": 0.1413
+      },
+      "over_under": {
+        "over_1_5": 0.9157,
+        "over_2_5": 0.7765,
+        "over_3_5": 0.5863
+      },
+      "btts": {
+        "yes": 0.6729,
+        "no": 0.3271
+      },
+      "top_scores": [
+        {
+          "score": "2-1",
+          "probability": 0.0841
+        },
+        {
+          "score": "3-1",
+          "probability": 0.0799
+        },
+        {
+          "score": "2-0",
+          "probability": 0.0671
+        },
+        {
+          "score": "3-0",
+          "probability": 0.0638
+        },
+        {
+          "score": "1-1",
+          "probability": 0.059
+        }
+      ]
+    },
+    "result": null,
+    "evaluation": null
+  },
+  "564812": {
+    "fixture_id": 564812,
+    "date": "2027-01-09T15:15:00Z",
+    "round": "Jornada 19",
+    "home": {
+      "id": 560,
+      "name": "Deportivo",
+      "full_name": "RC Deportivo La Coruña",
+      "tla": "DEP",
+      "logo": "https://crests.football-data.org/560.png"
+    },
+    "away": {
+      "id": 87,
+      "name": "Rayo Vallecano",
+      "full_name": "Rayo Vallecano de Madrid",
+      "tla": "RAY",
+      "logo": "https://crests.football-data.org/87.png"
+    },
+    "prediction": {
+      "expected_goals": {
+        "home": 1.48,
+        "away": 1.32
+      },
+      "probabilities": {
+        "home_win": 0.4119,
+        "draw": 0.2517,
+        "away_win": 0.3364
+      },
+      "over_under": {
+        "over_1_5": 0.7694,
+        "over_2_5": 0.5312,
+        "over_3_5": 0.3087
+      },
+      "btts": {
+        "yes": 0.5664,
+        "no": 0.4336
+      },
+      "top_scores": [
+        {
+          "score": "1-1",
+          "probability": 0.1187
+        },
+        {
+          "score": "1-0",
+          "probability": 0.09
+        },
+        {
+          "score": "2-1",
+          "probability": 0.0881
+        },
+        {
+          "score": "0-1",
+          "probability": 0.0799
+        },
+        {
+          "score": "1-2",
+          "probability": 0.0782
+        }
+      ]
+    },
+    "result": null,
+    "evaluation": null
+  },
+  "564817": {
+    "fixture_id": 564817,
+    "date": "2027-01-09T17:30:00Z",
+    "round": "Jornada 19",
+    "home": {
+      "id": 95,
+      "name": "Valencia",
+      "full_name": "Valencia CF",
+      "tla": "VAL",
+      "logo": "https://crests.football-data.org/95.png"
+    },
+    "away": {
+      "id": 84,
+      "name": "Málaga",
+      "full_name": "Málaga CF",
+      "tla": "MAL",
+      "logo": "https://crests.football-data.org/84.png"
+    },
+    "prediction": {
+      "expected_goals": {
+        "home": 1.83,
+        "away": 1.02
+      },
+      "probabilities": {
+        "home_win": 0.5645,
+        "draw": 0.2276,
+        "away_win": 0.2079
+      },
+      "over_under": {
+        "over_1_5": 0.7778,
+        "over_2_5": 0.5431,
+        "over_3_5": 0.3199
+      },
+      "btts": {
+        "yes": 0.5371,
+        "no": 0.4629
+      },
+      "top_scores": [
+        {
+          "score": "1-1",
+          "probability": 0.1078
+        },
+        {
+          "score": "1-0",
+          "probability": 0.1057
+        },
+        {
+          "score": "2-1",
+          "probability": 0.0988
+        },
+        {
+          "score": "2-0",
+          "probability": 0.0969
+        },
+        {
+          "score": "3-1",
+          "probability": 0.0604
+        }
+      ]
+    },
+    "result": null,
+    "evaluation": null
+  },
+  "564810": {
+    "fixture_id": 564810,
+    "date": "2027-01-09T20:00:00Z",
+    "round": "Jornada 19",
+    "home": {
+      "id": 86,
+      "name": "Real Madrid",
+      "full_name": "Real Madrid CF",
+      "tla": "RMA",
+      "logo": "https://crests.football-data.org/86.png"
+    },
+    "away": {
+      "id": 88,
+      "name": "Levante",
+      "full_name": "Levante UD",
+      "tla": "LEV",
+      "logo": "https://crests.football-data.org/88.png"
+    },
+    "prediction": {
+      "expected_goals": {
+        "home": 2.77,
+        "away": 0.79
+      },
+      "probabilities": {
+        "home_win": 0.785,
+        "draw": 0.1346,
+        "away_win": 0.0804
+      },
+      "over_under": {
+        "over_1_5": 0.8703,
+        "over_2_5": 0.69,
+        "over_3_5": 0.4761
+      },
+      "btts": {
+        "yes": 0.5127,
+        "no": 0.4873
+      },
+      "top_scores": [
+        {
+          "score": "2-0",
+          "probability": 0.109
+        },
+        {
+          "score": "3-0",
+          "probability": 0.1005
+        },
+        {
+          "score": "2-1",
+          "probability": 0.0863
+        },
+        {
+          "score": "3-1",
+          "probability": 0.0796
+        },
+        {
+          "score": "1-0",
+          "probability": 0.0787
+        }
+      ]
+    },
+    "result": null,
+    "evaluation": null
+  },
+  "564814": {
+    "fixture_id": 564814,
+    "date": "2027-01-10T13:00:00Z",
+    "round": "Jornada 19",
+    "home": {
+      "id": 263,
+      "name": "Alavés",
+      "full_name": "Deportivo Alavés",
+      "tla": "ALA",
+      "logo": "https://crests.football-data.org/263.png"
+    },
+    "away": {
+      "id": 92,
+      "name": "Real Sociedad",
+      "full_name": "Real Sociedad de Fútbol",
+      "tla": "RSO",
+      "logo": "https://crests.football-data.org/92.png"
+    },
+    "prediction": {
+      "expected_goals": {
+        "home": 2.15,
+        "away": 1.42
+      },
+      "probabilities": {
+        "home_win": 0.5416,
+        "draw": 0.2071,
+        "away_win": 0.2513
+      },
+      "over_under": {
+        "over_1_5": 0.8708,
+        "over_2_5": 0.6909,
+        "over_3_5": 0.4772
+      },
+      "btts": {
+        "yes": 0.6693,
+        "no": 0.3307
+      },
+      "top_scores": [
+        {
+          "score": "2-1",
+          "probability": 0.0925
+        },
+        {
+          "score": "1-1",
+          "probability": 0.0862
+        },
+        {
+          "score": "3-1",
+          "probability": 0.0661
+        },
+        {
+          "score": "2-2",
+          "probability": 0.0656
+        },
+        {
+          "score": "2-0",
+          "probability": 0.0652
+        }
+      ]
+    },
+    "result": null,
+    "evaluation": null
+  },
+  "564816": {
+    "fixture_id": 564816,
+    "date": "2027-01-10T15:15:00Z",
+    "round": "Jornada 19",
+    "home": {
+      "id": 80,
+      "name": "Espanyol",
+      "full_name": "RCD Espanyol de Barcelona",
+      "tla": "ESP",
+      "logo": "https://crests.football-data.org/80.png"
+    },
+    "away": {
+      "id": 90,
+      "name": "Real Betis",
+      "full_name": "Real Betis Balompié",
+      "tla": "BET",
+      "logo": "https://crests.football-data.org/90.png"
+    },
+    "prediction": {
+      "expected_goals": {
+        "home": 1.27,
+        "away": 1.18
+      },
+      "probabilities": {
+        "home_win": 0.384,
+        "draw": 0.2732,
+        "away_win": 0.3428
+      },
+      "over_under": {
+        "over_1_5": 0.7014,
+        "over_2_5": 0.4423,
+        "over_3_5": 0.2309
+      },
+      "btts": {
+        "yes": 0.4974,
+        "no": 0.5026
+      },
+      "top_scores": [
+        {
+          "score": "1-1",
+          "probability": 0.1294
+        },
+        {
+          "score": "1-0",
+          "probability": 0.1097
+        },
+        {
+          "score": "0-1",
+          "probability": 0.1022
+        },
+        {
+          "score": "0-0",
+          "probability": 0.0866
+        },
+        {
+          "score": "2-1",
+          "probability": 0.0819
+        }
+      ]
+    },
+    "result": null,
+    "evaluation": null
+  },
+  "564808": {
+    "fixture_id": 564808,
+    "date": "2027-01-10T17:30:00Z",
+    "round": "Jornada 19",
+    "home": {
+      "id": 77,
+      "name": "Athletic",
+      "full_name": "Athletic Club",
+      "tla": "ATH",
+      "logo": "https://crests.football-data.org/77.png"
+    },
+    "away": {
+      "id": 94,
+      "name": "Villarreal",
+      "full_name": "Villarreal CF",
+      "tla": "VIL",
+      "logo": "https://crests.football-data.org/94.png"
+    },
+    "prediction": {
+      "expected_goals": {
+        "home": 1.45,
+        "away": 1.27
+      },
+      "probabilities": {
+        "home_win": 0.4118,
+        "draw": 0.2561,
+        "away_win": 0.3321
+      },
+      "over_under": {
+        "over_1_5": 0.7544,
+        "over_2_5": 0.5106,
+        "over_3_5": 0.2897
+      },
+      "btts": {
+        "yes": 0.5501,
+        "no": 0.4499
+      },
+      "top_scores": [
+        {
+          "score": "1-1",
+          "probability": 0.1214
+        },
+        {
+          "score": "1-0",
+          "probability": 0.0955
+        },
+        {
+          "score": "2-1",
+          "probability": 0.0878
+        },
+        {
+          "score": "0-1",
+          "probability": 0.084
+        },
+        {
+          "score": "1-2",
+          "probability": 0.0772
+        }
+      ]
+    },
+    "result": null,
+    "evaluation": null
+  },
+  "564811": {
+    "fixture_id": 564811,
+    "date": "2027-01-10T20:00:00Z",
+    "round": "Jornada 19",
+    "home": {
+      "id": 79,
+      "name": "Osasuna",
+      "full_name": "CA Osasuna",
+      "tla": "OSA",
+      "logo": "https://crests.football-data.org/79.png"
+    },
+    "away": {
+      "id": 81,
+      "name": "Barça",
+      "full_name": "FC Barcelona",
+      "tla": "FCB",
+      "logo": "https://crests.football-data.org/81.png"
+    },
+    "prediction": {
+      "expected_goals": {
+        "home": 0.9,
+        "away": 3.6
+      },
+      "probabilities": {
+        "home_win": 0.0531,
+        "draw": 0.0892,
+        "away_win": 0.8577
+      },
+      "over_under": {
+        "over_1_5": 0.9389,
+        "over_2_5": 0.8263,
+        "over_3_5": 0.6574
+      },
+      "btts": {
+        "yes": 0.577,
+        "no": 0.423
+      },
+      "top_scores": [
+        {
+          "score": "0-3",
+          "probability": 0.0865
+        },
+        {
+          "score": "0-4",
+          "probability": 0.0779
+        },
+        {
+          "score": "1-3",
+          "probability": 0.0778
+        },
+        {
+          "score": "0-2",
+          "probability": 0.0721
+        },
+        {
+          "score": "1-4",
+          "probability": 0.0701
+        }
+      ]
+    },
+    "result": null,
+    "evaluation": null
+  },
+  "564815": {
+    "fixture_id": 564815,
+    "date": "2027-01-11T20:00:00Z",
+    "round": "Jornada 19",
+    "home": {
+      "id": 559,
+      "name": "Sevilla FC",
+      "full_name": "Sevilla FC",
+      "tla": "SEV",
+      "logo": "https://crests.football-data.org/559.png"
+    },
+    "away": {
+      "id": 558,
+      "name": "Celta",
+      "full_name": "RC Celta de Vigo",
+      "tla": "CEL",
+      "logo": "https://crests.football-data.org/558.png"
+    },
+    "prediction": {
+      "expected_goals": {
+        "home": 1.79,
+        "away": 0.86
+      },
+      "probabilities": {
+        "home_win": 0.5949,
+        "draw": 0.229,
+        "away_win": 0.1761
+      },
+      "over_under": {
+        "over_1_5": 0.7416,
+        "over_2_5": 0.4934,
+        "over_3_5": 0.2744
+      },
+      "btts": {
+        "yes": 0.4794,
+        "no": 0.5206
+      },
+      "top_scores": [
+        {
+          "score": "1-0",
+          "probability": 0.1269
+        },
+        {
+          "score": "2-0",
+          "probability": 0.1136
+        },
+        {
+          "score": "1-1",
+          "probability": 0.1087
+        },
+        {
+          "score": "2-1",
+          "probability": 0.0973
+        },
+        {
+          "score": "0-0",
+          "probability": 0.0708
+        }
+      ]
+    },
+    "result": null,
+    "evaluation": null
+  },
   "564848": {
     "fixture_id": 564848,
     "date": "2027-02-07T00:00:00Z",
