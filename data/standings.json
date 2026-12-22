@@ -66,14 +66,14 @@
       "logo": "https://crests.football-data.org/90.png"
     },
     "points": 31,
-    "played": 16,
+    "played": 17,
     "win": 9,
     "draw": 4,
-    "lose": 3,
-    "goals_for": 28,
-    "goals_against": 23,
-    "goal_diff": 5,
-    "form": "D,W,L,D,W"
+    "lose": 4,
+    "goals_for": 29,
+    "goals_against": 25,
+    "goal_diff": 4,
+    "form": "L,D,W,L,D"
   },
   {
     "rank": 5,
@@ -97,6 +97,25 @@
   {
     "rank": 6,
     "team": {
+      "id": 77,
+      "name": "Athletic",
+      "full_name": "Athletic Club",
+      "tla": "ATH",
+      "logo": "https://crests.football-data.org/77.png"
+    },
+    "points": 27,
+    "played": 17,
+    "win": 7,
+    "draw": 6,
+    "lose": 4,
+    "goals_for": 28,
+    "goals_against": 18,
+    "goal_diff": 10,
+    "form": "W,D,W,D,W"
+  },
+  {
+    "rank": 7,
+    "team": {
       "id": 94,
       "name": "Villarreal",
       "full_name": "Villarreal CF",
@@ -114,7 +133,7 @@
     "form": "W,W,W,W,L"
   },
   {
-    "rank": 7,
+    "rank": 8,
     "team": {
       "id": 92,
       "name": "Real Sociedad",
@@ -131,25 +150,6 @@
     "goals_against": 37,
     "goal_diff": -9,
     "form": "L,W,L,L,L"
-  },
-  {
-    "rank": 8,
-    "team": {
-      "id": 77,
-      "name": "Athletic",
-      "full_name": "Athletic Club",
-      "tla": "ATH",
-      "logo": "https://crests.football-data.org/77.png"
-    },
-    "points": 24,
-    "played": 16,
-    "win": 6,
-    "draw": 6,
-    "lose": 4,
-    "goals_for": 26,
-    "goals_against": 17,
-    "goal_diff": 9,
-    "form": "D,W,D,W,L"
   },
   {
     "rank": 9,
