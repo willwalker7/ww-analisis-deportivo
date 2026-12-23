@@ -4625,31 +4625,6 @@
     }
   },
   {
-    "id": 564817,
-    "date": "2027-01-09T17:30:00Z",
-    "round": "Jornada 19",
-    "status": "NS",
-    "elapsed": null,
-    "home": {
-      "id": 95,
-      "name": "Valencia",
-      "full_name": "Valencia CF",
-      "tla": "VAL",
-      "logo": "https://crests.football-data.org/95.png"
-    },
-    "away": {
-      "id": 84,
-      "name": "Málaga",
-      "full_name": "Málaga CF",
-      "tla": "MAL",
-      "logo": "https://crests.football-data.org/84.png"
-    },
-    "goals": {
-      "home": null,
-      "away": null
-    }
-  },
-  {
     "id": 564810,
     "date": "2027-01-09T20:00:00Z",
     "round": "Jornada 19",
@@ -4718,6 +4693,31 @@
       "full_name": "Real Betis Balompié",
       "tla": "BET",
       "logo": "https://crests.football-data.org/90.png"
+    },
+    "goals": {
+      "home": null,
+      "away": null
+    }
+  },
+  {
+    "id": 564817,
+    "date": "2027-01-10T15:15:00Z",
+    "round": "Jornada 19",
+    "status": "NS",
+    "elapsed": null,
+    "home": {
+      "id": 95,
+      "name": "Valencia",
+      "full_name": "Valencia CF",
+      "tla": "VAL",
+      "logo": "https://crests.football-data.org/95.png"
+    },
+    "away": {
+      "id": 84,
+      "name": "Málaga",
+      "full_name": "Málaga CF",
+      "tla": "MAL",
+      "logo": "https://crests.football-data.org/84.png"
     },
     "goals": {
       "home": null,
