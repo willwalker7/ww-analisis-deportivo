@@ -4303,7 +4303,7 @@
     "id": 564807,
     "date": "2027-01-02T13:00:00Z",
     "round": "Jornada 18",
-    "status": "NS",
+    "status": "FT",
     "elapsed": null,
     "home": {
       "id": 87,
@@ -4320,15 +4320,15 @@
       "logo": "https://crests.football-data.org/78.png"
     },
     "goals": {
-      "home": null,
-      "away": null
+      "home": 1,
+      "away": 2
     }
   },
   {
     "id": 564800,
     "date": "2027-01-02T15:15:00Z",
     "round": "Jornada 18",
-    "status": "NS",
+    "status": "LIVE",
     "elapsed": null,
     "home": {
       "id": 88,
@@ -4345,8 +4345,8 @@
       "logo": "https://crests.football-data.org/95.png"
     },
     "goals": {
-      "home": null,
-      "away": null
+      "home": 0,
+      "away": 0
     }
   },
   {

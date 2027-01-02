@@ -46,15 +46,15 @@
       "tla": "ATL",
       "logo": "https://crests.football-data.org/78.png"
     },
-    "points": 38,
-    "played": 18,
-    "win": 12,
+    "points": 41,
+    "played": 19,
+    "win": 13,
     "draw": 2,
     "lose": 4,
-    "goals_for": 39,
-    "goals_against": 22,
-    "goal_diff": 17,
-    "form": "W,D,L,L,W"
+    "goals_for": 41,
+    "goals_against": 23,
+    "goal_diff": 18,
+    "form": "W,W,D,L,L"
   },
   {
     "rank": 4,
@@ -199,14 +199,14 @@
       "logo": "https://crests.football-data.org/87.png"
     },
     "points": 21,
-    "played": 17,
+    "played": 18,
     "win": 6,
     "draw": 3,
-    "lose": 8,
-    "goals_for": 21,
-    "goals_against": 32,
-    "goal_diff": -11,
-    "form": "W,L,L,W,W"
+    "lose": 9,
+    "goals_for": 22,
+    "goals_against": 34,
+    "goal_diff": -12,
+    "form": "L,W,L,L,W"
   },
   {
     "rank": 12,
